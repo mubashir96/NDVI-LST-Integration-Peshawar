@@ -1,0 +1,93 @@
+{
+  "allow_partial_run": false,
+  "bootstrap_replicates": 999,
+  "bootstrap_seed": 20260711,
+  "create_input_manifest_baseline": false,
+  "dry_run_audit_only": false,
+  "expected_crs": "EPSG:32642",
+  "expected_transform": [
+    30.0,
+    0.0,
+    628785.0,
+    0.0,
+    -30.0,
+    3939015.0
+  ],
+  "figure_dpi": 300,
+  "figure_format": "png",
+  "font_size": 11,
+  "gee_script_names": [
+    "GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2000_2012.js",
+    "GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2013_2020.js",
+    "GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2021_2025.js"
+  ],
+  "hotspot_alpha": 0.05,
+  "hpi_class_breaks": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "inference_limitations": [
+    "BH is primary under positive dependence; BY is the arbitrary-dependence sensitivity.",
+    "Gi* p-values use the asymptotic standard-normal reference distribution rather than conditional spatial randomization.",
+    "Gi* identifies clustering, not causal heat drivers.",
+    "HPI is descriptive; temporal n_eff and block bootstraps are sensitivity diagnostics."
+  ],
+  "legacy_hotspot_z_threshold": 1.96,
+  "methodology_version": "phase3_v35a_thesis_audit_2026-07-11",
+  "min_valid_pixels": 30,
+  "min_valid_years": 20,
+  "nodata": -9999.0,
+  "notebook_snapshot_name": "Phase3_hotspot_detection_ThesisAuditReady.ipynb",
+  "project_root": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4",
+  "require_clean_output_directory": true,
+  "required_packages": [
+    "numpy",
+    "pandas",
+    "rasterio",
+    "geopandas",
+    "scipy",
+    "shapely",
+    "matplotlib",
+    "affine"
+  ],
+  "run_id": "phase3_hotspot_final_acceptance",
+  "save_fdr_q_rasters": true,
+  "spatial_block_sizes_px": [
+    32,
+    64,
+    128
+  ],
+  "temporal_block_length_years": 3,
+  "temporal_chunk_pixels": 200000,
+  "temporal_max_lag": 3,
+  "temporal_min_lag_pairs": 6,
+  "years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ]
+}

@@ -1,0 +1,2 @@
+analysis_period,season,analysis_support_m,mask_type,valid_pixels,valid_area_km2,mean_hpi,std_hpi,min_hpi,max_hpi,hotspot_z_threshold,hpi_denominator,note
+2000-2025,May-September,30,relaxed_20of26,1585612,1427.0508,0.13183680176734924,0.21986255049705505,0.0,1.0,1.96,per_pixel_valid_year_count,HPI denominator is per-pixel valid year count; relaxed support mask is >= 20/26 years.

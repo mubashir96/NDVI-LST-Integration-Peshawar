@@ -1,0 +1,9 @@
+{
+  "completed_utc": "2026-07-13T06:13:23.419437+00:00",
+  "input_count": 36,
+  "manifest": "provenance/run_manifest.json",
+  "manifest_sha256": "25c55920596b62db2a1e809987ff51f9d0c9d70e7c21a4f1095523cb900cc65b",
+  "output_count": 47,
+  "run_id": "markov_hotspot_dynamics_native30m_final_acceptance",
+  "status": "completed"
+}

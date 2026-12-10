@@ -1,0 +1,3 @@
+method,primary,n_criteria,lambda_max,ci,cr,cr_threshold,is_valid
+principal_eigenvector,True,4,4.0309834982978945,0.010327832765964828,0.01147536973996092,0.1,True
+normalized_column_mean,False,4,4.03103950215422,0.010346500718073415,0.011496111908970461,0.1,True

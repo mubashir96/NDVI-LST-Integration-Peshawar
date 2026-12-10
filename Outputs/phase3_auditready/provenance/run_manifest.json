@@ -1,0 +1,1200 @@
+{
+  "completed_utc": "2026-07-12T10:43:01.573960+00:00",
+  "configuration": {
+    "allow_partial_run": false,
+    "bootstrap_replicates": 999,
+    "bootstrap_seed": 20260711,
+    "create_input_manifest_baseline": false,
+    "dry_run_audit_only": false,
+    "expected_crs": "EPSG:32642",
+    "expected_transform": [
+      30.0,
+      0.0,
+      628785.0,
+      0.0,
+      -30.0,
+      3939015.0
+    ],
+    "figure_dpi": 300,
+    "figure_format": "png",
+    "font_size": 11,
+    "gee_script_names": [
+      "GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2000_2012.js",
+      "GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2013_2020.js",
+      "GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2021_2025.js"
+    ],
+    "hotspot_alpha": 0.05,
+    "hpi_class_breaks": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "inference_limitations": [
+      "BH is primary under positive dependence; BY is the arbitrary-dependence sensitivity.",
+      "Gi* p-values use the asymptotic standard-normal reference distribution rather than conditional spatial randomization.",
+      "Gi* identifies clustering, not causal heat drivers.",
+      "HPI is descriptive; temporal n_eff and block bootstraps are sensitivity diagnostics."
+    ],
+    "legacy_hotspot_z_threshold": 1.96,
+    "methodology_version": "phase3_v35a_thesis_audit_2026-07-11",
+    "min_valid_pixels": 30,
+    "min_valid_years": 20,
+    "nodata": -9999.0,
+    "notebook_snapshot_name": "Phase3_hotspot_detection_ThesisAuditReady.ipynb",
+    "project_root": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4",
+    "require_clean_output_directory": true,
+    "required_packages": [
+      "numpy",
+      "pandas",
+      "rasterio",
+      "geopandas",
+      "scipy",
+      "shapely",
+      "matplotlib",
+      "affine"
+    ],
+    "run_id": "phase3_hotspot_final_acceptance",
+    "save_fdr_q_rasters": true,
+    "spatial_block_sizes_px": [
+      32,
+      64,
+      128
+    ],
+    "temporal_block_length_years": 3,
+    "temporal_chunk_pixels": 200000,
+    "temporal_max_lag": 3,
+    "temporal_min_lag_pairs": 6,
+    "years": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "configuration_sha256": "9526225367777453656520f4e657ee51596cdfe7ad8b8bc26054db3077eb1843",
+  "environment_sha256": "e8dc55465bb4677ed6c8fa86e0eba916b1614a546ba9e56ed4d63cab4aa466e0",
+  "frozen_input_manifest_sha256": "dcfb62c2250d292f8ac01ecfde5b366af3671a27dafffc9b7b14f15e4e8f8a36",
+  "limitations": [
+    "BH is primary under positive dependence; BY is the arbitrary-dependence sensitivity.",
+    "Gi* p-values use the asymptotic standard-normal reference distribution rather than conditional spatial randomization.",
+    "Gi* identifies clustering, not causal heat drivers.",
+    "HPI is descriptive; temporal n_eff and block bootstraps are sensitivity diagnostics."
+  ],
+  "manifest_version": "2.0",
+  "methodology_version": "phase3_v35a_thesis_audit_2026-07-11",
+  "outputs": [
+    {
+      "file": "annual_district_summary_2000_2025.csv",
+      "sha256": "55c8a7592b4c8336698cc7b0445204cb7aa4f0d34b97333acebb95561a92d9e5",
+      "size_bytes": 9889
+    },
+    {
+      "file": "figures/annual_hotspot_counts_30m.png",
+      "sha256": "54a24d9ca9cec70da3b964bfe9ed90a0f744d32c42030bc98254378388e8c78f",
+      "size_bytes": 172814
+    },
+    {
+      "file": "figures/gi_star_2000.png",
+      "sha256": "d8ea96f23aeaf1f9eaa80e71a2373873023898828befeab647295c00401e2afa",
+      "size_bytes": 2319057
+    },
+    {
+      "file": "figures/gi_star_2005.png",
+      "sha256": "818a691529dfb42ffdb6fe38152fcbd78350bd6f648176a2cd5b485879083fb1",
+      "size_bytes": 3090448
+    },
+    {
+      "file": "figures/gi_star_2010.png",
+      "sha256": "d3f7ca20f45a45e2e059b8e0eb3ab9ee25aca33f384d87bfda8019238b7c0f65",
+      "size_bytes": 2495213
+    },
+    {
+      "file": "figures/gi_star_2015.png",
+      "sha256": "b296f0ee8ca1ddcba728837f5927bb98f3c9cb48f0a38240abe35f8218405fb3",
+      "size_bytes": 2645935
+    },
+    {
+      "file": "figures/gi_star_2020.png",
+      "sha256": "69c75f6d9caeb7735e0567b6c033c3164c17c8e115785b094212c6c43a996e81",
+      "size_bytes": 2654012
+    },
+    {
+      "file": "figures/gi_star_2025.png",
+      "sha256": "4ade4abfabbc476bf20f866e311732e4fc8d8cee496596d25789ec40c440e377",
+      "size_bytes": 2472921
+    },
+    {
+      "file": "figures/gi_star_distribution_boxplot.png",
+      "sha256": "39bf4a65206b4114b94f7a7cbf429a18f0298deb52f7a85c2b7c4dd8d2f3385d",
+      "size_bytes": 132344
+    },
+    {
+      "file": "figures/hpi_map.png",
+      "sha256": "eac16065652463ed3736c06feed3e9ce6fa612287276785d60ddb577faca0d0c",
+      "size_bytes": 1859710
+    },
+    {
+      "file": "figures/mask_comparison_strict_vs_relaxed.png",
+      "sha256": "f5c8f218a4beadd2215c54a051579ea22991f70d624094fb5817ebd0bccbaec5",
+      "size_bytes": 1046735
+    },
+    {
+      "file": "figures/morans_i_timeseries.png",
+      "sha256": "d518f5d6149e46011fd17e4becf44cccaf2c2c937743a1c52b4c38c2d747cc3a",
+      "size_bytes": 152438
+    },
+    {
+      "file": "gi_star_q_bh_2000.tif",
+      "sha256": "4fc9480733b3a59df6ceb1dcc0dba558c14a0dbe48bb44ee157366e33cba0e82",
+      "size_bytes": 6478239
+    },
+    {
+      "file": "gi_star_q_bh_2001.tif",
+      "sha256": "ea3962c3a6d81d320f97e8fdebc17a03c867544fa99108b8d16c73a8311352a8",
+      "size_bytes": 7153351
+    },
+    {
+      "file": "gi_star_q_bh_2002.tif",
+      "sha256": "f8ff00754af437c1d130f4109edcdca030b7a0fb5eb13b378b6ae10d2bb4da9e",
+      "size_bytes": 6800332
+    },
+    {
+      "file": "gi_star_q_bh_2003.tif",
+      "sha256": "7b6f498c7e6c5185becac334a08043c88baf9fe7f9c9b5852e7915bf74553704",
+      "size_bytes": 7492765
+    },
+    {
+      "file": "gi_star_q_bh_2004.tif",
+      "sha256": "d0ca63cbab523e713b05b359e539fe9d7b20c6a298d924beeecf53cf45fe145b",
+      "size_bytes": 7517927
+    },
+    {
+      "file": "gi_star_q_bh_2005.tif",
+      "sha256": "2dc18c4df37ba0c99edf66a5a22f07ff5ff2ca165cb6d9c1e2edc0f2dcfdb3d6",
+      "size_bytes": 7616869
+    },
+    {
+      "file": "gi_star_q_bh_2006.tif",
+      "sha256": "016fd345bc357b9ac2e4f63f12d5488ee0bc64b51431696f2829c9a0a5409f34",
+      "size_bytes": 7599885
+    },
+    {
+      "file": "gi_star_q_bh_2007.tif",
+      "sha256": "9d6c8ec97e7cac198bc20a8a6fc97517e9dac089000517516bd84031192b7ab0",
+      "size_bytes": 7551303
+    },
+    {
+      "file": "gi_star_q_bh_2008.tif",
+      "sha256": "3814be2afa4f7c064d80fdfb7ac4b7e9d39b6035ded5ddbafc252a3f399f1848",
+      "size_bytes": 7202919
+    },
+    {
+      "file": "gi_star_q_bh_2009.tif",
+      "sha256": "e8d646f8145f5ce1ae8e18ed13c27a18c1e0ab784e0d727c135871a78bab7b02",
+      "size_bytes": 6732346
+    },
+    {
+      "file": "gi_star_q_bh_2010.tif",
+      "sha256": "f4a58b70c79f581c757348c312393aff66fe1619f801a515b1cea2baed35954e",
+      "size_bytes": 7200655
+    },
+    {
+      "file": "gi_star_q_bh_2011.tif",
+      "sha256": "f9696a4cfd98c1272ca0721a570f6f5d70aa82b2a295829744221e09cf1f1242",
+      "size_bytes": 7438779
+    },
+    {
+      "file": "gi_star_q_bh_2012.tif",
+      "sha256": "63b4d064de3f2bda0c6a0d99fe7bfa8f4b3021a18ac914beeb45452c5485bdf7",
+      "size_bytes": 7546507
+    },
+    {
+      "file": "gi_star_q_bh_2013.tif",
+      "sha256": "46ad46db155de5cd624d4cb5b64c88f65f6c3ff6a91c14729edd7a46a77161c9",
+      "size_bytes": 7510743
+    },
+    {
+      "file": "gi_star_q_bh_2014.tif",
+      "sha256": "37cb620dd54141965fa82bc459c7a67797ad29b96fe4a7d949bf4d11b8021c6a",
+      "size_bytes": 6844886
+    },
+    {
+      "file": "gi_star_q_bh_2015.tif",
+      "sha256": "8ad101cfc1edfbac55645d016cfe310e4849143859d04dd3d3b8145fbcf5d74f",
+      "size_bytes": 7485115
+    },
+    {
+      "file": "gi_star_q_bh_2016.tif",
+      "sha256": "9d58e5a197e53ec2dfea6be9da48328d84af5611b1fea0ddcbfd2f670029d2d0",
+      "size_bytes": 7328431
+    },
+    {
+      "file": "gi_star_q_bh_2017.tif",
+      "sha256": "5c9ad9907a0de6d8ddd97d36960007a6c9a8d28dfa45ee0c33100a9d4012ce5c",
+      "size_bytes": 7224431
+    },
+    {
+      "file": "gi_star_q_bh_2018.tif",
+      "sha256": "b86cddead18b2d19fb9b8c2a387b5d6b31288e85603aef6eff25394cb5bb4ba6",
+      "size_bytes": 7589073
+    },
+    {
+      "file": "gi_star_q_bh_2019.tif",
+      "sha256": "ed130178eb6df0c172478d40685a087d64caf720509635c78b1cfe39d494fb45",
+      "size_bytes": 7424836
+    },
+    {
+      "file": "gi_star_q_bh_2020.tif",
+      "sha256": "0a1555a48259b4e3a92b98c515afa7aac668527af4d10819f51e50f1ba880048",
+      "size_bytes": 7550169
+    },
+    {
+      "file": "gi_star_q_bh_2021.tif",
+      "sha256": "daf8e64fa935a2bcce0fd3e4bbe2dc4fed67bec7af7086964c1a73439bf0cc02",
+      "size_bytes": 7197759
+    },
+    {
+      "file": "gi_star_q_bh_2022.tif",
+      "sha256": "9c44f58ff847e03707f79a0b4618499b315cd5dc8b366416f800c20f695ff42b",
+      "size_bytes": 7599605
+    },
+    {
+      "file": "gi_star_q_bh_2023.tif",
+      "sha256": "1158199b2c906a6afbd51804a3084277890e3c0752533b09e85fdf36a5fb054c",
+      "size_bytes": 7487401
+    },
+    {
+      "file": "gi_star_q_bh_2024.tif",
+      "sha256": "48927385eaaf045577bb67706369023a40bab21b5bc6650514f5acbcd8170157",
+      "size_bytes": 7368875
+    },
+    {
+      "file": "gi_star_q_bh_2025.tif",
+      "sha256": "2962c5d66b24f1e09472fdb1d5989112b908b171ff8f115ed28e9e8ed1c9e35b",
+      "size_bytes": 7393879
+    },
+    {
+      "file": "gi_star_q_by_2000.tif",
+      "sha256": "ddcb0d17984447a196fa5928e33b4ddff45313dfd823a8542515c7d783e60b1a",
+      "size_bytes": 2623673
+    },
+    {
+      "file": "gi_star_q_by_2001.tif",
+      "sha256": "ddc1ce0a80865b12ebba470a7284e0d841c39dbd3f73591ead44f764377bf6c8",
+      "size_bytes": 2433297
+    },
+    {
+      "file": "gi_star_q_by_2002.tif",
+      "sha256": "a8b58c4d64e46540d2241bbfc908cbe75a4692b450ab3ec4e62e15c8e61f90ed",
+      "size_bytes": 2449638
+    },
+    {
+      "file": "gi_star_q_by_2003.tif",
+      "sha256": "577725fc46689d95a733b7ee389030204d2bd4580748ec1c43d7c1e9bcd325ba",
+      "size_bytes": 2373215
+    },
+    {
+      "file": "gi_star_q_by_2004.tif",
+      "sha256": "da8c2d634086397c5098e4617efc96a6d42f5c3bbcf67b3fbe7a0edfc478d9d1",
+      "size_bytes": 2875703
+    },
+    {
+      "file": "gi_star_q_by_2005.tif",
+      "sha256": "f8fe26561da6d9e352a9fba6e37edaf4d1f3227616b4103730cef21061449398",
+      "size_bytes": 2567293
+    },
+    {
+      "file": "gi_star_q_by_2006.tif",
+      "sha256": "38c858db85847ec4e5c3765b9e20e3d750ad6e86b0ab46127aac376b638579ba",
+      "size_bytes": 2721087
+    },
+    {
+      "file": "gi_star_q_by_2007.tif",
+      "sha256": "48975f783b392ae9e670ddd4472e2d65f8ef7eb7290ee7b126210b8054fca906",
+      "size_bytes": 1909027
+    },
+    {
+      "file": "gi_star_q_by_2008.tif",
+      "sha256": "8b77894d1a09b714683f952c0b837f1c6f638f84a01ee2da422bb5b170df9bdf",
+      "size_bytes": 3615707
+    },
+    {
+      "file": "gi_star_q_by_2009.tif",
+      "sha256": "dff4b4ee5ce119720a2afe2c2fa33ddbfefe3f2d51d4c02afe5042f7077240e2",
+      "size_bytes": 2396656
+    },
+    {
+      "file": "gi_star_q_by_2010.tif",
+      "sha256": "670b948a7c638fce943b3a7c4fb3db44d49251a56f57748a3c2796a05385ffb3",
+      "size_bytes": 2884707
+    },
+    {
+      "file": "gi_star_q_by_2011.tif",
+      "sha256": "d000731377c55f60c2ce7eaa62aa03b23d7ee9ca1971f76e3b4a91b66a2847e7",
+      "size_bytes": 2329545
+    },
+    {
+      "file": "gi_star_q_by_2012.tif",
+      "sha256": "d0c3e914c22fbfc4af1056250d6aa4587237562dab161c2e93f1d984f50c3dac",
+      "size_bytes": 2293059
+    },
+    {
+      "file": "gi_star_q_by_2013.tif",
+      "sha256": "5a3d93bb36459e677101ed8ecc15bb6c12b0dbdde87ddf0fbe292160a7be32cd",
+      "size_bytes": 3035027
+    },
+    {
+      "file": "gi_star_q_by_2014.tif",
+      "sha256": "4f5c8c782b2f03d895623fce5c1deddac759cb088142972a9075f6262af569ff",
+      "size_bytes": 2923180
+    },
+    {
+      "file": "gi_star_q_by_2015.tif",
+      "sha256": "4e3e1cfa3a18be661924375ac0f515fe0c0046396deca1eef230d0c569c1ef9f",
+      "size_bytes": 2264091
+    },
+    {
+      "file": "gi_star_q_by_2016.tif",
+      "sha256": "b0b47fc789a56796613b4723205df89b413893ced5b90fec7bd903de0c25d989",
+      "size_bytes": 2028327
+    },
+    {
+      "file": "gi_star_q_by_2017.tif",
+      "sha256": "d626b4f6a1f0c14da4f8c7f858c8f16dc1da731db4dc0be0acaf25060aa925e2",
+      "size_bytes": 2509849
+    },
+    {
+      "file": "gi_star_q_by_2018.tif",
+      "sha256": "38d8dee29fdeea0600ed5f5f49399cb231a70597ebe57a7c2118df30d364fa14",
+      "size_bytes": 2372405
+    },
+    {
+      "file": "gi_star_q_by_2019.tif",
+      "sha256": "4db8c2f508d8f6be50a1405496d829045b1ab7f24aeba387cd96cdf2e5da2d33",
+      "size_bytes": 2565792
+    },
+    {
+      "file": "gi_star_q_by_2020.tif",
+      "sha256": "80eac912a6cb7a290f00fa67c09ab4f3e914bb3f68f46e1b845a9b30759d866a",
+      "size_bytes": 2390215
+    },
+    {
+      "file": "gi_star_q_by_2021.tif",
+      "sha256": "9fadeda6eaa9dc1575fc009779709f9faf738e9d34a0ddf8934640780d7fb24e",
+      "size_bytes": 2715437
+    },
+    {
+      "file": "gi_star_q_by_2022.tif",
+      "sha256": "c0b53f991b0114efd72732888d182d59b6d8428d15ec40b943bdf13a29ffc069",
+      "size_bytes": 2750039
+    },
+    {
+      "file": "gi_star_q_by_2023.tif",
+      "sha256": "f5ce5fdd75223d06d311b7ed0e022ac90cddf231e4400ca15f30c5261f574150",
+      "size_bytes": 2210667
+    },
+    {
+      "file": "gi_star_q_by_2024.tif",
+      "sha256": "fe3f7d73e10ec30b6637d640ef5f6c2039cff17fe8b9849ad282254231703a27",
+      "size_bytes": 1474833
+    },
+    {
+      "file": "gi_star_q_by_2025.tif",
+      "sha256": "376b50abde1216ae0b55425016cbfdc98df2367ea5160c193fd18744ea75d55b",
+      "size_bytes": 2497119
+    },
+    {
+      "file": "gi_star_z_2000.tif",
+      "sha256": "eacb656a88d370549c31a08032e895db029443da5a612a34576fcccdb4f9f084",
+      "size_bytes": 6654387
+    },
+    {
+      "file": "gi_star_z_2001.tif",
+      "sha256": "5632be7f1e9f35e1a40b6e348e57cdc2777c8bab9556bd7e1470bdd250088fcf",
+      "size_bytes": 7061925
+    },
+    {
+      "file": "gi_star_z_2002.tif",
+      "sha256": "b7581ae4d6d020dba735a6ba9e607abdc4793d850497a3fb7b2f85b25bebe4a2",
+      "size_bytes": 6745004
+    },
+    {
+      "file": "gi_star_z_2003.tif",
+      "sha256": "243092e5d378b477d6c8e925489a65163f3cbc3b1dfb5f8385656ab6872bc659",
+      "size_bytes": 7493313
+    },
+    {
+      "file": "gi_star_z_2004.tif",
+      "sha256": "9dec1814bd2e7577e55888c191b51ef29992ca35084bdc813e2f34c95f9d8e56",
+      "size_bytes": 7442465
+    },
+    {
+      "file": "gi_star_z_2005.tif",
+      "sha256": "3eaf697c06324f606c9309dba3619f2280f194d0e207266faaf061e1e841ca8b",
+      "size_bytes": 7588885
+    },
+    {
+      "file": "gi_star_z_2006.tif",
+      "sha256": "0cdd23258105f7c84b802d8ce833a91a3e6cea5f2eed3bd40549c5b167cf727e",
+      "size_bytes": 7547347
+    },
+    {
+      "file": "gi_star_z_2007.tif",
+      "sha256": "a6cce508c06bcbcca11aafd44d5aab9856ea296c9c3541b558aedc830b56306f",
+      "size_bytes": 7654155
+    },
+    {
+      "file": "gi_star_z_2008.tif",
+      "sha256": "2dea3bf2bfd0df061d4c4d442f4eaf51baefb2198facf99a965726a739ea8366",
+      "size_bytes": 7102933
+    },
+    {
+      "file": "gi_star_z_2009.tif",
+      "sha256": "d26968ee402f1e2437b07ef341df69332c2e8fc317c763a286718be6801d1226",
+      "size_bytes": 6688702
+    },
+    {
+      "file": "gi_star_z_2010.tif",
+      "sha256": "6bee5c3f4a83f2a73bbee5d12a00046dfd78b69f48f3eee8c859010c367d4f12",
+      "size_bytes": 7255483
+    },
+    {
+      "file": "gi_star_z_2011.tif",
+      "sha256": "c4d8a3326e9ec7b79238df26765649f442ea6683ff2e286a44788fecf92c431f",
+      "size_bytes": 7380929
+    },
+    {
+      "file": "gi_star_z_2012.tif",
+      "sha256": "3f3f4ab455e4f53326d99beaffa235f80d6cb4f16ece0a361aa4c6b274192e4e",
+      "size_bytes": 7516165
+    },
+    {
+      "file": "gi_star_z_2013.tif",
+      "sha256": "f66f29bfeee16c94e9e2b293706f8aa26593c7b6fdc0ddc1febbeb3a99cce5ed",
+      "size_bytes": 7385901
+    },
+    {
+      "file": "gi_star_z_2014.tif",
+      "sha256": "b1539e931704be5198ee8a5c2b8b1d2e6f97b7dca09413a0df1eb7bd5aa99bde",
+      "size_bytes": 6875862
+    },
+    {
+      "file": "gi_star_z_2015.tif",
+      "sha256": "9a53604e5b256e99da816e23e4b74c20d333513008486ebf1465b7dabcefc647",
+      "size_bytes": 7541729
+    },
+    {
+      "file": "gi_star_z_2016.tif",
+      "sha256": "f73fe6cd70fc733687a6780c03636932f86ac4ed952415d49a6c0efd2cf68fb9",
+      "size_bytes": 7363025
+    },
+    {
+      "file": "gi_star_z_2017.tif",
+      "sha256": "a7e8d9ac8e610ac9ae9b96e467cc011434758d560afcbb83f3bc85a688ee4788",
+      "size_bytes": 7130899
+    },
+    {
+      "file": "gi_star_z_2018.tif",
+      "sha256": "a38f11246b0f45e06bc72fc76f4b303c19ac5c2e05f246b232fb6b284a822798",
+      "size_bytes": 7599391
+    },
+    {
+      "file": "gi_star_z_2019.tif",
+      "sha256": "5e9bb64ad6cf047e1b01344940bc1681127b23f5ae50c41546aecd3e8d2884c5",
+      "size_bytes": 7319638
+    },
+    {
+      "file": "gi_star_z_2020.tif",
+      "sha256": "2ccf107d8fbe3b008ad64c49b55e3502c38a04ab688c56459285174793358310",
+      "size_bytes": 7477197
+    },
+    {
+      "file": "gi_star_z_2021.tif",
+      "sha256": "10e38325969c7c4393caac43014eefa307fb54a3fbcdc169f66bf1b4dc295eeb",
+      "size_bytes": 7272723
+    },
+    {
+      "file": "gi_star_z_2022.tif",
+      "sha256": "1bfc24c481f7653ee7ac628ce52d1af2a5e6b2e5045192736cbb446c078a40ba",
+      "size_bytes": 7512423
+    },
+    {
+      "file": "gi_star_z_2023.tif",
+      "sha256": "8c9375ae8c2e61b1a434333160a757b951da31ee83eb87ddea6431afe4fb6728",
+      "size_bytes": 7441219
+    },
+    {
+      "file": "gi_star_z_2024.tif",
+      "sha256": "15eae34d4beebe2b9f299993d255e221c3bbac9d8886aed26aac0da288e654c2",
+      "size_bytes": 7526889
+    },
+    {
+      "file": "gi_star_z_2025.tif",
+      "sha256": "beb0512fa37679ef2132983d7d5aa70350ac4f9df4c4bcaa74f47cf8584bc184",
+      "size_bytes": 7318055
+    },
+    {
+      "file": "gi_star_z_stack_2000_2025.tif",
+      "sha256": "85ea552f5114bc28b47dc4805678150b950da46f5ca5ae1d8085fdb883b718ac",
+      "size_bytes": 189651375
+    },
+    {
+      "file": "hotspot_annual_summary_2000_2025.csv",
+      "sha256": "ce7402fea2b4b3b089cbc3981e7974496c7c9cf721f29a5bed51fb4d461a5232",
+      "size_bytes": 9641
+    },
+    {
+      "file": "hotspot_flag_2000.tif",
+      "sha256": "f22867af917ebf0d807cc614819305d808b033af7def78cdc2b6676f628d92bd",
+      "size_bytes": 113219
+    },
+    {
+      "file": "hotspot_flag_2001.tif",
+      "sha256": "96f426f70b48c17579b06622a5406a233bf4471f7f79e5a27ac377bf72685b00",
+      "size_bytes": 102083
+    },
+    {
+      "file": "hotspot_flag_2002.tif",
+      "sha256": "7e6fcae1a40d0675e41049e3f3f98bc8ebbb42703cb1c42d73025a4c7c3610ef",
+      "size_bytes": 122042
+    },
+    {
+      "file": "hotspot_flag_2003.tif",
+      "sha256": "ef864da8cba296ce1cc047eeb407274a9e6f193789862955fb28ee17e87f4dbc",
+      "size_bytes": 112591
+    },
+    {
+      "file": "hotspot_flag_2004.tif",
+      "sha256": "ff053947afaae502dd63a6461f5bfcc01073a55c1a6ca0d37c31c89b836666e9",
+      "size_bytes": 111809
+    },
+    {
+      "file": "hotspot_flag_2005.tif",
+      "sha256": "eeb6aa96748eab20b2e0749d81e2c1fb05ecc7ae30cca17668d4f8438a56db9f",
+      "size_bytes": 113887
+    },
+    {
+      "file": "hotspot_flag_2006.tif",
+      "sha256": "8e66ae5cd215bf4fd5667d73dde6c22a616d957f7ecc5a48fa2f7f9f83f0f223",
+      "size_bytes": 112217
+    },
+    {
+      "file": "hotspot_flag_2007.tif",
+      "sha256": "35ee4c9e2ee3e04c712d917599c40f066ae2c3a612ff1d975a004314d988fcfc",
+      "size_bytes": 113403
+    },
+    {
+      "file": "hotspot_flag_2008.tif",
+      "sha256": "b59254662de219de8df328dfee68fb8946ba47dc1de5a4e41389daeb0c694416",
+      "size_bytes": 105903
+    },
+    {
+      "file": "hotspot_flag_2009.tif",
+      "sha256": "bf9ecc3367f3703813a16cdbe48db400bdd0e1ac45a1d91209bf3e5058848de6",
+      "size_bytes": 142864
+    },
+    {
+      "file": "hotspot_flag_2010.tif",
+      "sha256": "b900516ceb3610a44252c27c23a7ccb64fa0eb48398a66b78da37610d67797a8",
+      "size_bytes": 102507
+    },
+    {
+      "file": "hotspot_flag_2011.tif",
+      "sha256": "9e707aed05e1241f084b1c21f08f4290fac6369660e4dd7fffdd2c6bb078d2ab",
+      "size_bytes": 104607
+    },
+    {
+      "file": "hotspot_flag_2012.tif",
+      "sha256": "d0f5d23d11a6e872f670fa0e7b3ae8a55ce79769741bac7218846dc7cf998a67",
+      "size_bytes": 110327
+    },
+    {
+      "file": "hotspot_flag_2013.tif",
+      "sha256": "89f455f83cb5686c800a3ed2795ee7eefed9bb29eff1b9a99e11c9bd318eba2f",
+      "size_bytes": 107671
+    },
+    {
+      "file": "hotspot_flag_2014.tif",
+      "sha256": "5ddd163b40c4ab32f247f3e2276f3004bcfa1c7a4ba5b7ab3373470840101043",
+      "size_bytes": 114324
+    },
+    {
+      "file": "hotspot_flag_2015.tif",
+      "sha256": "007ce093baa82e8ef51d24a8ce60f0d4e200c741a4d9209c7c0331d330c39b21",
+      "size_bytes": 107073
+    },
+    {
+      "file": "hotspot_flag_2016.tif",
+      "sha256": "b1e3a4721bdc74a55914da2cc605fc2b897c9f14333aa5da548d9bd18b5ea98b",
+      "size_bytes": 95867
+    },
+    {
+      "file": "hotspot_flag_2017.tif",
+      "sha256": "159e47938a2137f48b61d3730f48751bb25ed7b00c237c2fb3000e46697b9d46",
+      "size_bytes": 114273
+    },
+    {
+      "file": "hotspot_flag_2018.tif",
+      "sha256": "c103c79b69dae74615c53cd328cc432165eb4d07140694b6c452a670cc2ffc05",
+      "size_bytes": 117389
+    },
+    {
+      "file": "hotspot_flag_2019.tif",
+      "sha256": "82fdfd66e9be3d3f0eea1b049e59bfb99c2d75c047dd1c79a35103515ceddb47",
+      "size_bytes": 109410
+    },
+    {
+      "file": "hotspot_flag_2020.tif",
+      "sha256": "870923164aa7c6b5f6965fb9e17cd36bee2ab7568fe9c8c1f76261f713d68857",
+      "size_bytes": 104855
+    },
+    {
+      "file": "hotspot_flag_2021.tif",
+      "sha256": "1501fc2e9526be893bf53fa337af5fb649029e6c8fdd96612483e99ec24e664d",
+      "size_bytes": 105625
+    },
+    {
+      "file": "hotspot_flag_2022.tif",
+      "sha256": "6b27cc41c1a0bdc382d7555f69b8bddc9c6ee99a0827b45d9fe247a1712f9d28",
+      "size_bytes": 106591
+    },
+    {
+      "file": "hotspot_flag_2023.tif",
+      "sha256": "b256ea3f86061f7b6cd3c5b2c02cc7c454ea3bb5039b52681ab8110fca61d8b6",
+      "size_bytes": 100027
+    },
+    {
+      "file": "hotspot_flag_2024.tif",
+      "sha256": "a75eb4a28c4b7206ad19e08483e535c835004b3eb2bcf368cf163f5a4cc7486e",
+      "size_bytes": 92257
+    },
+    {
+      "file": "hotspot_flag_2025.tif",
+      "sha256": "827d74a897aac4a8244b2af30e4f302ae0ebe8c1f1a3ab692a17c482999366b6",
+      "size_bytes": 102023
+    },
+    {
+      "file": "hotspot_flag_stack_2000_2025.tif",
+      "sha256": "d752d67bc2cb4b7ef90f1df13efb56c13f901558bb329937d7d1c99dea3565b5",
+      "size_bytes": 2599685
+    },
+    {
+      "file": "hpi_2000_2025.tif",
+      "sha256": "089c0ef744c5d28ca3d1ebea52e1d623bfd3748a82b9d4ec6209b57eecb3e92d",
+      "size_bytes": 740539
+    },
+    {
+      "file": "hpi_class_areas_2000_2025.csv",
+      "sha256": "93fa71d5fd17c7c43e45b9f924bfaef160f652084540926810f58e9421e435a5",
+      "size_bytes": 326
+    },
+    {
+      "file": "hpi_classes_2000_2025.tif",
+      "sha256": "bbeafe350595a97492b4e43b5f3450daaf686acac1613884ab9700fcb1b7146c",
+      "size_bytes": 145275
+    },
+    {
+      "file": "hpi_hotspot_year_count_2000_2025.tif",
+      "sha256": "5a1df1777f50d53365dfc859ad33fcb75698afec49de4005e6b16d38b35223aa",
+      "size_bytes": 443777
+    },
+    {
+      "file": "hpi_summary_2000_2025.csv",
+      "sha256": "a63351400695bd7261558f59e370ffed5f6620abead00a3ebe66863ab1141617",
+      "size_bytes": 381
+    },
+    {
+      "file": "hpi_temporal_n_eff_2000_2025.tif",
+      "sha256": "87756d0caa2f4370a49845f14dc02a22c2b9f963e11ee295c2892770de955a8b",
+      "size_bytes": 1138227
+    },
+    {
+      "file": "hpi_temporal_n_obs_2000_2025.tif",
+      "sha256": "12103e864d1ae838fdb51237f29d8c8aca841ee390ab2bbe2858af2dcf3c45d6",
+      "size_bytes": 146795
+    },
+    {
+      "file": "hpi_valid_year_count_2000_2025.tif",
+      "sha256": "0f81f9795671feb2e1d98c3b843ab2470818f7a637efe7307510771057aefa7c",
+      "size_bytes": 147675
+    },
+    {
+      "file": "lst_z_2000.tif",
+      "sha256": "ca71c03f5fefd8c6377bc75111c2b1a4f2067c90c39775acc7aad41bd137bf5d",
+      "size_bytes": 5377199
+    },
+    {
+      "file": "lst_z_2001.tif",
+      "sha256": "875b3f2d6a99b49614174b91a07bcecc5b0a10791f9ed726a36729ccfe65d12e",
+      "size_bytes": 5971141
+    },
+    {
+      "file": "lst_z_2002.tif",
+      "sha256": "adeb5cde4ac807fc16192fc41bb43f7335bf704f21bfd1d2d679d7d189e3d517",
+      "size_bytes": 5250906
+    },
+    {
+      "file": "lst_z_2003.tif",
+      "sha256": "16a2f654d516514135288f23f9fd9d56b40a230c6669203dcf4d1fbbb6a8c412",
+      "size_bytes": 6496921
+    },
+    {
+      "file": "lst_z_2004.tif",
+      "sha256": "96eb389180b2b9ed211ace9136a4203bfa8fa27b3c24d1ecf65db87925b5b5d7",
+      "size_bytes": 6686427
+    },
+    {
+      "file": "lst_z_2005.tif",
+      "sha256": "3e8ed131b457139cfcb53cd0f114eda9523dbf386cb5d012377c5bafedbf0905",
+      "size_bytes": 7194659
+    },
+    {
+      "file": "lst_z_2006.tif",
+      "sha256": "e827891b996c1009fa64491b83b084f6d8a58d3c7c4dc89cfd301904d0f69fb0",
+      "size_bytes": 6903777
+    },
+    {
+      "file": "lst_z_2007.tif",
+      "sha256": "cb48b95b86577cc2b4759591798be4d275be0176c6b4580c8d10a79f1489ea31",
+      "size_bytes": 6904999
+    },
+    {
+      "file": "lst_z_2008.tif",
+      "sha256": "303c90c6a06463bbdb0ba3f1e0e919f08ca1058385841099f7bfbac47b49af99",
+      "size_bytes": 5568967
+    },
+    {
+      "file": "lst_z_2009.tif",
+      "sha256": "3a77c24be824a04e8804e3e74d3128decf4e2b47af4ade42e325b1f9ba28af31",
+      "size_bytes": 5430002
+    },
+    {
+      "file": "lst_z_2010.tif",
+      "sha256": "8058be4d586fa9c8e22f2b3b2e151d2bcd29acb005d7b7c5f7b1a0a1476b648e",
+      "size_bytes": 6117785
+    },
+    {
+      "file": "lst_z_2011.tif",
+      "sha256": "e73f48e644bc24f09443f52af0ce010a12450ed2801d88370be21b0af9628158",
+      "size_bytes": 5886919
+    },
+    {
+      "file": "lst_z_2012.tif",
+      "sha256": "0dc9724f332aab5507c9f7a91f264ab417f9421394ca332d9f4f8750a8265e66",
+      "size_bytes": 6918541
+    },
+    {
+      "file": "lst_z_2013.tif",
+      "sha256": "cec63628f3fc53c4d6267aeac2acec3c0b330f68f3efa63578fb90b52dff1d51",
+      "size_bytes": 6964453
+    },
+    {
+      "file": "lst_z_2014.tif",
+      "sha256": "74138f448a26c6ea7062377ae50d3fdb6b7601fe9a4d53a019a9b473d31e694a",
+      "size_bytes": 6409756
+    },
+    {
+      "file": "lst_z_2015.tif",
+      "sha256": "59943bae7e5a19649a01bd56a3bce19239303bf6ed8e7c3441bd68c82e14e4b1",
+      "size_bytes": 7160675
+    },
+    {
+      "file": "lst_z_2016.tif",
+      "sha256": "c8fb42340f12a06f1a57877403e5ec822c2f82392f0a2960875efbeb38bb4702",
+      "size_bytes": 7031031
+    },
+    {
+      "file": "lst_z_2017.tif",
+      "sha256": "0b3927cfb8dcf2810f0c0459d42edb263cb6c7fe1aac0e8c9f370e2fca055a59",
+      "size_bytes": 6878663
+    },
+    {
+      "file": "lst_z_2018.tif",
+      "sha256": "d3f06e7094ad90fd39528221e33aede72c085c556ea01dfa97699070f81c3ff2",
+      "size_bytes": 7313761
+    },
+    {
+      "file": "lst_z_2019.tif",
+      "sha256": "07bd1b2a8ebd8b4d740fdf494cb1cbff2e265eec0c413130c8fee6a0165285fc",
+      "size_bytes": 7023354
+    },
+    {
+      "file": "lst_z_2020.tif",
+      "sha256": "ebdef5d882b2e15638db676e05e5c2b9b17f7cb637294af1221a65e33b0afa1f",
+      "size_bytes": 7155245
+    },
+    {
+      "file": "lst_z_2021.tif",
+      "sha256": "1e411181b8ab31b15f59e23ce8331e9e9bb693a8829159928b192ddadc5160de",
+      "size_bytes": 6902965
+    },
+    {
+      "file": "lst_z_2022.tif",
+      "sha256": "ed437e07f826d412721e31c78750dfe71f75f92dc502b2a6ec5e70124e49e134",
+      "size_bytes": 7173437
+    },
+    {
+      "file": "lst_z_2023.tif",
+      "sha256": "dee03181387c693e265bd500c82967b92ebf54a0211c04ad663e7e1905e398b0",
+      "size_bytes": 7144935
+    },
+    {
+      "file": "lst_z_2024.tif",
+      "sha256": "1dc7c05e28c28fbebfa1663e3c06a5c6e603a61eaf16ae3c4f7da79111b38c92",
+      "size_bytes": 7272375
+    },
+    {
+      "file": "lst_z_2025.tif",
+      "sha256": "2d6bd50f76fb946ec6a1f77a7398ec7ed2bacd58236868ed2e3a508ef120c710",
+      "size_bytes": 6795491
+    },
+    {
+      "file": "lst_zscore_stack_2000_2025.tif",
+      "sha256": "02843a3977d11f550e6dfa055ab83d316308e5d0801b27a8b7f03c6d48b25c51",
+      "size_bytes": 171689045
+    },
+    {
+      "file": "provenance/analysis_configuration.json",
+      "sha256": "9526225367777453656520f4e657ee51596cdfe7ad8b8bc26054db3077eb1843",
+      "size_bytes": 2184
+    },
+    {
+      "file": "provenance/environment_summary.json",
+      "sha256": "e8dc55465bb4677ed6c8fa86e0eba916b1614a546ba9e56ed4d63cab4aa466e0",
+      "size_bytes": 425
+    },
+    {
+      "file": "provenance/requirements-freeze.txt",
+      "sha256": "9700ee783672513164e62677ba271723ba2b70666fe7621d805277288276e1af",
+      "size_bytes": 12681
+    },
+    {
+      "file": "provenance/verified_input_sha256.csv",
+      "sha256": "dcfb62c2250d292f8ac01ecfde5b366af3671a27dafffc9b7b14f15e4e8f8a36",
+      "size_bytes": 6121
+    },
+    {
+      "file": "qaqc/annual_raster_inventory.csv",
+      "sha256": "fcc87cebf92c839a217f5c53dc6da3fc4943cfc996a17381ea5e7d7a4a87bc6c",
+      "size_bytes": 11959
+    },
+    {
+      "file": "qaqc/notebook_run_summary.csv",
+      "sha256": "7070e9409afb1fee73b5b5eaa38025fcc6b427f22ef8e22e83b0addddf07261f",
+      "size_bytes": 688
+    },
+    {
+      "file": "qaqc/output_raster_manifest.csv",
+      "sha256": "2affc076561b0531a5e19b2e98bc4a3e3349c9ee5b4fdc3683f95724b66b2c28",
+      "size_bytes": 22155
+    },
+    {
+      "file": "qaqc/phase3_dependence_control_summary.csv",
+      "sha256": "e6321424578d1e929107fc7215013c86413023cd842cb3a8ed622795a4d89208",
+      "size_bytes": 133
+    },
+    {
+      "file": "qaqc/spatial_block_bootstrap_annual_hotspot_share.csv",
+      "sha256": "d23bc131a3cc78b41873690345f9166a57795c023ecbcee0e2f3a2f62a76440b",
+      "size_bytes": 6812
+    },
+    {
+      "file": "qaqc/study_boundary_mask_verification.csv",
+      "sha256": "7e271100d3dcde7ca72fb42d09cce7adc11853020382ee6d25e3d593dfddb38c",
+      "size_bytes": 738
+    },
+    {
+      "file": "qaqc/temporal_block_bootstrap_hotspot_area_trend.csv",
+      "sha256": "61de4a8a6f3ffdbc4dd90b83519f90282299914b86b5502c71ccd859ea321177",
+      "size_bytes": 159
+    },
+    {
+      "file": "qaqc/valid_lst_year_support_exact_counts.csv",
+      "sha256": "8e3a12cbe05b1320710c27c7debf3bd75bb01b869762e8673b5c2aaa9ff4a668",
+      "size_bytes": 523
+    },
+    {
+      "file": "qaqc/valid_lst_year_support_histogram.csv",
+      "sha256": "275fa1efd7d932fc0bf1c189903ea4770ab24a69a0e2f40cfd11d542c2aaea24",
+      "size_bytes": 181
+    },
+    {
+      "file": "qaqc/verified_input_manifest.csv",
+      "sha256": "dcfb62c2250d292f8ac01ecfde5b366af3671a27dafffc9b7b14f15e4e8f8a36",
+      "size_bytes": 6121
+    },
+    {
+      "file": "qaqc/warnings_and_exclusions.csv",
+      "sha256": "fc3d4bff4646933d780c7316975d6ec8b1f2688de22d221a609e6b7193f2b8a7",
+      "size_bytes": 20
+    },
+    {
+      "file": "study_area_polygon_mask.tif",
+      "sha256": "55a19537e1e151ab828916b0ddd41d33ae1806f9fdd43cf509918354388f7224",
+      "size_bytes": 79529
+    },
+    {
+      "file": "study_mask_relaxed.tif",
+      "sha256": "1be8fb287ab8be3f8f11bac2f54cf0b16e97e04fe6dbe6ac9f3d705a733bf124",
+      "size_bytes": 81631
+    },
+    {
+      "file": "study_mask_strict.tif",
+      "sha256": "be5691a902d7a089a44737b0b8bc8e6efd1e2e90940d16c53285980768ac4fc5",
+      "size_bytes": 115103
+    }
+  ],
+  "phase": "phase3",
+  "requirements_freeze_sha256": "9700ee783672513164e62677ba271723ba2b70666fe7621d805277288276e1af",
+  "run_id": "phase3_hotspot_final_acceptance",
+  "started_utc": "2026-07-12T10:39:37.066193+00:00",
+  "status": "completed",
+  "verified_inputs": [
+    {
+      "file": "Peshawar_CoverageReport_2000_2025.csv",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_CoverageReport_2000_2025.csv",
+      "role": "coverage_report",
+      "sha256": "797f33b3f81c5c486df6e8263b072adeed0d3be5e27635a8a00531d744dc0cf3",
+      "size_bytes": 9675
+    },
+    {
+      "file": "peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2000_2012.js",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2000_2012.js",
+      "role": "gee_script_1",
+      "sha256": "31c15a66fbf89c448dd72f941e51b66a819a60132649cb5da70c84bb235f8a80",
+      "size_bytes": 131669
+    },
+    {
+      "file": "peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2013_2020.js",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2013_2020.js",
+      "role": "gee_script_2",
+      "sha256": "987e880e7c40b2c74799941538656cf8f8d45db47e3d34a78295ded6c7208fe8",
+      "size_bytes": 131984
+    },
+    {
+      "file": "peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2021_2025.js",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/GEEScript/peshawar_gee_script_v35a_osm_boundary_frozengrid_ready_2021_2025.js",
+      "role": "gee_script_3",
+      "sha256": "6632d657e2659ad258c959979f656ff4d629022918726ae23d7ba7034c55d46f",
+      "size_bytes": 131984
+    },
+    {
+      "file": "Peshawar_LST_2000.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2000.tif",
+      "role": "lst_2000",
+      "sha256": "68e02c9c59538aa51919517cd667109d223b2dd8aeb52b71e7e03e33dc8e56aa",
+      "size_bytes": 6331736
+    },
+    {
+      "file": "Peshawar_LST_2001.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2001.tif",
+      "role": "lst_2001",
+      "sha256": "85315000aec5eea6213fb8e65e14843ea1be97b2723034684a0c06ad0a8ee362",
+      "size_bytes": 6974335
+    },
+    {
+      "file": "Peshawar_LST_2002.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2002.tif",
+      "role": "lst_2002",
+      "sha256": "423603f7000a827a07596a7f126495ee1c8064d9a665ce7bd21bee8c1a8ef44d",
+      "size_bytes": 6131742
+    },
+    {
+      "file": "Peshawar_LST_2003.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2003.tif",
+      "role": "lst_2003",
+      "sha256": "a94f2eca68bcb357eae97bb8a064033955b180d0662fa7cab40ed5b27bd71fa1",
+      "size_bytes": 7487742
+    },
+    {
+      "file": "Peshawar_LST_2004.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2004.tif",
+      "role": "lst_2004",
+      "sha256": "bb6a66a8e54880abebe1955da612ed546fad060d6b005321547957f974b97b58",
+      "size_bytes": 7662577
+    },
+    {
+      "file": "Peshawar_LST_2005.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2005.tif",
+      "role": "lst_2005",
+      "sha256": "985cf3562eb5d224b4829b94fbc62402cee9ee4c776860e1aefce518d7613d95",
+      "size_bytes": 8252524
+    },
+    {
+      "file": "Peshawar_LST_2006.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2006.tif",
+      "role": "lst_2006",
+      "sha256": "60dc97b51752e1374203095023293ecfd0fda7589334e8c3ca160c98533f2b6e",
+      "size_bytes": 7962599
+    },
+    {
+      "file": "Peshawar_LST_2007.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2007.tif",
+      "role": "lst_2007",
+      "sha256": "941efeeaf7b8c72dcfb3e0f2f6fa0112cd6b9f149309765619d5ed422cfd6679",
+      "size_bytes": 7827401
+    },
+    {
+      "file": "Peshawar_LST_2008.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2008.tif",
+      "role": "lst_2008",
+      "sha256": "4fb3284205e3145b0c91699fb52ee4c0ebee174ea2730121586bf1c410c93404",
+      "size_bytes": 6729252
+    },
+    {
+      "file": "Peshawar_LST_2009.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2009.tif",
+      "role": "lst_2009",
+      "sha256": "bd1cd018d54ecbe15a67125673e4435e4d4bfbe2bf0ef0554ffb3db0b4043fb2",
+      "size_bytes": 6262709
+    },
+    {
+      "file": "Peshawar_LST_2010.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2010.tif",
+      "role": "lst_2010",
+      "sha256": "9d1b44c978ceb8e5f8755a2ae04e18155bf2685e3454418c0d002ea85f28e5d0",
+      "size_bytes": 7234322
+    },
+    {
+      "file": "Peshawar_LST_2011.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2011.tif",
+      "role": "lst_2011",
+      "sha256": "fda4b0d63ac49938c1381ce94369f5aaf5356f34ad591859ae53b23ab4a598a2",
+      "size_bytes": 6907586
+    },
+    {
+      "file": "Peshawar_LST_2012.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2012.tif",
+      "role": "lst_2012",
+      "sha256": "7d4e8138cbbc6433cb552eedb5c7256b48755c27b4c665ac1ddb33961ec01e19",
+      "size_bytes": 8028046
+    },
+    {
+      "file": "Peshawar_LST_2013.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2013.tif",
+      "role": "lst_2013",
+      "sha256": "c1961216f8da1dc48420261b2b8442233f836a8654f3dbd7614d631e800d7b2d",
+      "size_bytes": 7498429
+    },
+    {
+      "file": "Peshawar_LST_2014.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2014.tif",
+      "role": "lst_2014",
+      "sha256": "8d33459e5ad43a65cef6022d04a8b6ba8efef10431cc74b57139181fcae76743",
+      "size_bytes": 6877928
+    },
+    {
+      "file": "Peshawar_LST_2015.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2015.tif",
+      "role": "lst_2015",
+      "sha256": "1d9ab19018d5c4043f5f6b87d7ad25b2247aa7de784cabc5eca96d3a9b5eadd2",
+      "size_bytes": 7411314
+    },
+    {
+      "file": "Peshawar_LST_2016.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2016.tif",
+      "role": "lst_2016",
+      "sha256": "a6c18f58456aff8a823281de5b8c2b0c9f3679ae70cb1e6fa986fe835436c4d6",
+      "size_bytes": 7479313
+    },
+    {
+      "file": "Peshawar_LST_2017.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2017.tif",
+      "role": "lst_2017",
+      "sha256": "16e2ae50727645bb4b0cba6aa3309f1665d605b55aadd05c5888012ab4ebb330",
+      "size_bytes": 7319649
+    },
+    {
+      "file": "Peshawar_LST_2018.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2018.tif",
+      "role": "lst_2018",
+      "sha256": "5188c315005e58b24a10ca04a552153d253d07e9afe3918f745c79e5ba1b4871",
+      "size_bytes": 7599014
+    },
+    {
+      "file": "Peshawar_LST_2019.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2019.tif",
+      "role": "lst_2019",
+      "sha256": "7bd309720330c02256eb8ebabf2c42453d0fa1f95c09dc8f39938f5c90cbde90",
+      "size_bytes": 7480132
+    },
+    {
+      "file": "Peshawar_LST_2020.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2020.tif",
+      "role": "lst_2020",
+      "sha256": "ccc25480cf4243b8017d4dbf8e8108b649d0d2fb9f67fa5431a1852cf24db1e4",
+      "size_bytes": 7458539
+    },
+    {
+      "file": "Peshawar_LST_2021.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2021.tif",
+      "role": "lst_2021",
+      "sha256": "64ea49e9c9a749a86b36d41e6c51639d41b765aa14d066cb12132e04b591140d",
+      "size_bytes": 7569278
+    },
+    {
+      "file": "Peshawar_LST_2022.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2022.tif",
+      "role": "lst_2022",
+      "sha256": "7ca2b7ac359d85c602a66d43978e3cdabee280a6d143cc55b6ff258e8621e5f4",
+      "size_bytes": 7567224
+    },
+    {
+      "file": "Peshawar_LST_2023.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2023.tif",
+      "role": "lst_2023",
+      "sha256": "3a551e728a4bb26dfb227968895261c9c97b4408217ba725c6990ab314397296",
+      "size_bytes": 7664253
+    },
+    {
+      "file": "Peshawar_LST_2024.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2024.tif",
+      "role": "lst_2024",
+      "sha256": "a096f5799f307d0c16d897ec2d7ff67a3a87d0ef4ba662a3c86f399fdf3d1982",
+      "size_bytes": 7564382
+    },
+    {
+      "file": "Peshawar_LST_2025.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_LST_2025.tif",
+      "role": "lst_2025",
+      "sha256": "cde5741ce3982213dc3b3c4dcb89d0c804897e1568394065054f2f408b59e566",
+      "size_bytes": 7236931
+    },
+    {
+      "file": "Phase3_hotspot_detection_ThesisAuditReady.ipynb",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/provenance/notebooks/Phase3_hotspot_detection_ThesisAuditReady.ipynb",
+      "role": "notebook_snapshot",
+      "sha256": "ff65608c7ba11a05a78921281247f434b5c2f38125ec2ec8e5cfb27c0d7c6283",
+      "size_bytes": 95112
+    },
+    {
+      "file": "Peshawar_Boundary.geojson",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_Boundary.geojson",
+      "role": "study_boundary",
+      "sha256": "6b09786f7d036ccb5b923b04720ba06101330c663e646f2468d5a7566ca1231a",
+      "size_bytes": 14395
+    }
+  ]
+}

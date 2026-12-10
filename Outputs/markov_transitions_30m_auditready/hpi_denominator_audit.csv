@@ -1,0 +1,2 @@
+validated_pixels,minimum_denominator,maximum_denominator,unique_denominators,maximum_hpi_error,maximum_integer_residual,validation_rule
+1585612,20,26,"[20, 21, 22, 23, 24, 25, 26]",2.8610229518832853e-08,7.152557373046875e-07,hotspot_year_count / per_pixel_valid_year_count

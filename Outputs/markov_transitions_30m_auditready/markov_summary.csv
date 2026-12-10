@@ -1,0 +1,35 @@
+section,metric,value,note
+metadata,year_start,2000,
+metadata,year_end,2025,
+metadata,n_years,26,
+metadata,n_transitions,25,
+metadata,hpi_denominator,per_pixel_valid_count,must match Phase 3
+metadata,conceptual_hpi_threshold,0.25,
+metadata,first_practical_high_hpi_reference,0.28,sensitivity/historical 25-year reference
+metadata,hpi_increment_policy,per_pixel_denominator_specific,denominator-specific; no fixed 0.04 grid
+metadata,hpi_denominator_validation,True,see hpi_denominator_audit.csv
+metadata,persistence_threshold,0.5,
+metadata,persistence_test,one_sided_exact_binomial,one-sided exact binomial
+metadata,persistence_null_probability,0.5,
+metadata,primary_fdr_method,BH,
+metadata,sensitivity_fdr_method,BY,
+metadata,stripe_risk_cross_reference,True,see stripe_risk_cross_reference.csv
+metadata,laplace_alpha,0.0,0 = empirical observed-origin probability
+metadata,min_valid_transitions,19,low-support cells remain nodata
+metadata,fake_persistence_policy,disabled,P(H→H) undefined where H-origin row is unobserved
+metadata,regime_inference_policy,descriptive_observed_probability,BH raster is the primary inferential result
+metadata,benchmark_exact_match,True,see markov_benchmark_comparison.csv
+metadata,frozen_benchmark_sha256,7a37013dd1bd9a860c3d9711514af92849b01697944c406b488c9da3036de122,reviewed dependency archived in output provenance
+mask,polygon_pixels,1588002,exact OSM polygon boundary
+mask,classified_pixels,1568321,classes 0–4 only
+mask,eligible_unclassified_pixels,9336,undefined H-origin persistence
+class_counts,class_0,757060,Never hotspot
+class_percent,class_0_pct,48.2720,Never hotspot
+class_counts,class_1,468571,Low HPI + Low observed persistence
+class_percent,class_1_pct,29.8772,Low HPI + Low observed persistence
+class_counts,class_2,102725,High HPI + Low observed persistence
+class_percent,class_2_pct,6.5500,High HPI + Low observed persistence
+class_counts,class_3,36999,Low HPI + High observed persistence
+class_percent,class_3_pct,2.3591,Low HPI + High observed persistence
+class_counts,class_4,202966,High HPI + High observed persistence
+class_percent,class_4_pct,12.9416,High HPI + High observed persistence

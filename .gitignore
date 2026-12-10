@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python temporary files
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# GIS temporary files
+*.aux.xml
+*.ovr
+*.gpkg-wal
+*.gpkg-shm
+
+# Annual raster inputs
+Data/Annual Rasters/**/*.tif
+Data/Annual Rasters/**/*.tiff
+
+# Large analytical raster outputs
+Outputs/**/*.tif
+Outputs/**/*.tiff
+
+# Original project archives
+*.zip

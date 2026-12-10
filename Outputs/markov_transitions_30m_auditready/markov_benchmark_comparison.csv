@@ -1,0 +1,13 @@
+metric,expected,observed,difference,exact_match
+polygon_pixels,1588002,1588002,0,True
+support_domain_pixels,1585612,1585612,0,True
+polygon_excluded_support_pixels,2390,2390,0,True
+transition_eligible_pixels,1577657,1577657,0,True
+low_transition_support_pixels,7955,7955,0,True
+undefined_persistence_pixels,9336,9336,0,True
+classified_pixels,1568321,1568321,0,True
+class_0,757060,757060,0,True
+class_1,468571,468571,0,True
+class_2,102725,102725,0,True
+class_3,36999,36999,0,True
+class_4,202966,202966,0,True

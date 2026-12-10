@@ -1,0 +1,117 @@
+# ============================================================
+# NDVI-LST Integration Project
+# Git ignore rules for Python, Jupyter, GIS, and research data
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+
+# --- Virtual environments and local configuration ---
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.env
+.env.*
+!.env.example
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+.profile/
+.jupyter/
+
+# --- IDEs and editors ---
+.vscode/
+.idea/
+*.swo
+*.swp
+*~
+
+# --- Operating system files ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# --- Logs, temporary files, and caches ---
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- GIS sidecar and temporary files ---
+*.aux.xml
+*.ovr
+*.tfw
+*.jgw
+*.pgw
+*.qpj
+*.shp.xml
+*.gpkg-wal
+*.gpkg-shm
+*.lock
+*.sdat
+*.sgrd
+
+# --- Temporary/intermediate raster and processing outputs ---
+# Keep final, documented research outputs under version control when suitable.
+# Do not commit temporary processing products.
+**/temp/
+**/tmp/
+**/intermediate/
+**/scratch/
+
+# --- Annual input rasters ---
+# These 52 annual NDVI/LST GeoTIFFs can be large. They are excluded by default
+# to prevent accidental oversized commits. Publish them through approved data
+# storage or Git LFS, and remove/comment these rules if you intentionally
+# version the rasters in this repository.
+# Annual raster inputs
+Data/Annual Rasters/**/*.tif
+Data/Annual Rasters/**/*.tiff
+
+# Large analytical raster outputs
+Outputs/**/*.tif
+Outputs/**/*.tiff
+
+# Temporary GIS products
+Outputs/**/*.aux.xml
+Outputs/**/*.ovr
+
+# --- Local credentials and private cloud configuration ---
+*service-account*.json
+*credentials*.json
+*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# --- Archive files ---
+# The extracted source files should be organized in the repository instead.
+# Remove/comment these rules if an archive itself is intentionally required.
+*.zip
+*.7z
+*.rar
+
+# --- Optional local environment / execution artefacts ---
+.DS_Store?
+*.pid

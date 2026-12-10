@@ -1,0 +1,9 @@
+{
+  "completed_utc": "2026-07-13T10:44:01.325228+00:00",
+  "input_count": 67,
+  "manifest": "provenance/run_manifest.json",
+  "manifest_sha256": "24a4c42389d5ef9d9b30329ca79c0905ae3e9231f08e66e694172dd38b7974ff",
+  "output_count": 50,
+  "run_id": "phase4_ahp_wlc_c4_removed_v1",
+  "status": "completed"
+}

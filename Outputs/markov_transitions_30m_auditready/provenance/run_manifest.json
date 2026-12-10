@@ -1,0 +1,604 @@
+{
+  "completed_utc": "2026-07-13T06:13:23.389527+00:00",
+  "configuration": {
+    "allow_partial_run": false,
+    "bootstrap_replicates": 999,
+    "bootstrap_seed": 20260711,
+    "create_input_manifest_baseline": false,
+    "create_native30m_benchmark_baseline": false,
+    "dry_run_audit_only": false,
+    "expected_crs": "EPSG:32642",
+    "expected_polygon_pixels": 1588002,
+    "expected_support_pixels": 1585612,
+    "expected_transform": [
+      30.0,
+      0.0,
+      628785.0,
+      0.0,
+      -30.0,
+      3939015.0
+    ],
+    "fdr_alpha": 0.05,
+    "first_practical_high_hpi": 0.28,
+    "hpi_increment_policy": "per_pixel_denominator_specific",
+    "hpi_increment_step": null,
+    "hpi_threshold": 0.25,
+    "inference_limitations": [
+      "Regime classes are descriptive, not causal or inferential labels.",
+      "Overlapping transitions motivate temporal block-bootstrap sensitivity.",
+      "BH is primary under positive dependence; BY and multi-scale spatial blocks are sensitivities.",
+      "Regime classes use observed P(H\u2192H); only BH-significant pixels support inferential persistence wording.",
+      "Stripe-risk flags are cross-references and do not authorize gap filling or imputation."
+    ],
+    "int_nodata": -1,
+    "laplace_alpha": 0.0,
+    "methodology_version": "markov_v37_native30m_binomial_bh_striperisk_2026-07-13",
+    "min_h_origin_transitions_for_test": 5,
+    "min_valid_transitions": 19,
+    "nodata": -9999.0,
+    "notebook_snapshot_name": "markov_hotspot_dynamics_ThesisAuditReady_REMEDIATED.ipynb",
+    "persistence_null_probability": 0.5,
+    "persistence_test": "one_sided_exact_binomial",
+    "persistence_threshold": 0.5,
+    "phase3_notebook_snapshot_name": "Phase3_hotspot_detection_ThesisAuditReady.ipynb",
+    "primary_fdr_method": "BH",
+    "project_root": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4",
+    "require_clean_output_directory": true,
+    "require_exact_benchmark_match": true,
+    "required_packages": [
+      "numpy",
+      "pandas",
+      "rasterio",
+      "geopandas",
+      "scipy",
+      "shapely",
+      "matplotlib",
+      "affine"
+    ],
+    "run_id": "markov_hotspot_dynamics_native30m_final_acceptance",
+    "run_pipeline": true,
+    "sensitivity_fdr_method": "BY",
+    "spatial_block_sizes_px": [
+      32,
+      64,
+      128
+    ],
+    "temporal_block_length_years": 3,
+    "years": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "configuration_sha256": "fd6b1948916062185aa09c0237569489d2e93c495442711380ea1fc5146c7e7f",
+  "environment_sha256": "a865b34351d389e64002c8d541d37b858e311f8a68eab7a4d273f142131c1eb2",
+  "frozen_input_manifest_sha256": "0fa719cb8d130c29fa5b4dd1ec896751a041d15f23e71f09a08f07648916d5bc",
+  "limitations": [
+    "Regime classes are descriptive, not causal or inferential labels.",
+    "Overlapping transitions motivate temporal block-bootstrap sensitivity.",
+    "BH is primary under positive dependence; BY and multi-scale spatial blocks are sensitivities.",
+    "Regime classes use observed P(H\u2192H); only BH-significant pixels support inferential persistence wording.",
+    "Stripe-risk flags are cross-references and do not authorize gap filling or imputation."
+  ],
+  "manifest_version": "2.0",
+  "methodology_version": "markov_v37_native30m_binomial_bh_striperisk_2026-07-13",
+  "outputs": [
+    {
+      "file": "P_HH.tif",
+      "sha256": "6f875defd620e4fdfe210a709925975e821691bcf643f724aaf90ba6fd296da4",
+      "size_bytes": 1525588
+    },
+    {
+      "file": "P_HN.tif",
+      "sha256": "9798884d3d309a876a437314f9a2f28e806417b74591208022bb3a789aa7551a",
+      "size_bytes": 1598070
+    },
+    {
+      "file": "P_NH.tif",
+      "sha256": "09c6c7eff8db22eed1a4926886cd8d76d5c10fc25187b936ebc0c1d1b034091e",
+      "size_bytes": 1804919
+    },
+    {
+      "file": "P_NN.tif",
+      "sha256": "f21f0bf95d479167442419c0d4bbe1b1d15bf1a9b00a41803e74fb8c556f7328",
+      "size_bytes": 1935651
+    },
+    {
+      "file": "hotspot_year_count.tif",
+      "sha256": "38733994b2743720fe73434721d735a0d45446ea6172484652441f09f46736f7",
+      "size_bytes": 706704
+    },
+    {
+      "file": "hpi_denominator_audit.csv",
+      "sha256": "811b55b80f862e794d2c0da462bec90acb9e4e0f13e2a4dc32e0ad699ef36027",
+      "size_bytes": 274
+    },
+    {
+      "file": "hpi_markov.tif",
+      "sha256": "50d164fffc949aed1677bcbff620cfe9430ce0e77d84fc01b1a4b25b42dfeff5",
+      "size_bytes": 1649716
+    },
+    {
+      "file": "markov_benchmark_comparison.csv",
+      "sha256": "bdc15805f4585c84c26b97d4da2e035a9daf78bc524d3279449a552a6a271d95",
+      "size_bytes": 507
+    },
+    {
+      "file": "markov_classified_mask.tif",
+      "sha256": "7c30230fa3291b1ed492f6779053b8df44ff9ab1f450e4811aaf3d9ddc005d8f",
+      "size_bytes": 268296
+    },
+    {
+      "file": "markov_eligible_mask.tif",
+      "sha256": "0e061472a3105b89afc5a04f3f593c3f3483c2dfe4fec8e8a838c3081f8aba85",
+      "size_bytes": 263322
+    },
+    {
+      "file": "markov_summary.csv",
+      "sha256": "8efd328ad6955b139a08d0c5cfdc0f4057fb31c6833ac24f0c6405ad9e677bfe",
+      "size_bytes": 2186
+    },
+    {
+      "file": "n_HH.tif",
+      "sha256": "5492882eeb230e5ce946d136b9f07bf529eec6d992b45e1a15a5401b1c0a0010",
+      "size_bytes": 512346
+    },
+    {
+      "file": "n_HN.tif",
+      "sha256": "d31446dbef8b82742bca821cfa52d431e2a1833c0d694f3508e28c3f12248faa",
+      "size_bytes": 573576
+    },
+    {
+      "file": "n_NH.tif",
+      "sha256": "310afbeb8e14cd8e3565c81b6062142bf726562c07c5298471ac818eb368f8c6",
+      "size_bytes": 574354
+    },
+    {
+      "file": "n_NN.tif",
+      "sha256": "86965a9688e0c3414cec5db07c68e4859ff1900c3b8cc14654e0aae18a93e739",
+      "size_bytes": 789342
+    },
+    {
+      "file": "persistence_p_one_sided.tif",
+      "sha256": "3e671006f4d12ebc13e8a43bb1e743000394be7041b9a2bc5b2d88160e6bfd81",
+      "size_bytes": 1299538
+    },
+    {
+      "file": "persistence_q_bh.tif",
+      "sha256": "1df3c0bc94f5a7d015cab2a86cdfd2545c54b1ac499294dad1d97bbde8072502",
+      "size_bytes": 1087856
+    },
+    {
+      "file": "persistence_q_by.tif",
+      "sha256": "98174c9e7535541f3000f87f5e65e09675bfaf42b944fd18ae2260e5a95af9d7",
+      "size_bytes": 831052
+    },
+    {
+      "file": "persistence_sig_bh.tif",
+      "sha256": "dc7efe80fd01aebd10def765b779d5686b2e3d676c34f8c298bccdb61baf94d4",
+      "size_bytes": 272747
+    },
+    {
+      "file": "persistence_sig_by.tif",
+      "sha256": "74f3f7cc090ef628fd85493effcf78bff1571e992dbffa4c4c61c8c42850b98a",
+      "size_bytes": 265517
+    },
+    {
+      "file": "provenance/analysis_configuration.json",
+      "sha256": "fd6b1948916062185aa09c0237569489d2e93c495442711380ea1fc5146c7e7f",
+      "size_bytes": 2434
+    },
+    {
+      "file": "provenance/environment_summary.json",
+      "sha256": "a865b34351d389e64002c8d541d37b858e311f8a68eab7a4d273f142131c1eb2",
+      "size_bytes": 425
+    },
+    {
+      "file": "provenance/frozen_native30m_benchmark.json",
+      "sha256": "7a37013dd1bd9a860c3d9711514af92849b01697944c406b488c9da3036de122",
+      "size_bytes": 809
+    },
+    {
+      "file": "provenance/requirements-freeze.txt",
+      "sha256": "9700ee783672513164e62677ba271723ba2b70666fe7621d805277288276e1af",
+      "size_bytes": 12681
+    },
+    {
+      "file": "provenance/verified_input_sha256.csv",
+      "sha256": "0fa719cb8d130c29fa5b4dd1ec896751a041d15f23e71f09a08f07648916d5bc",
+      "size_bytes": 7839
+    },
+    {
+      "file": "qaqc/annual_transition_counts.csv",
+      "sha256": "fb93ffffdd0bdaa9680e32a4f8b93a37601e36b6d73fbcc9a531c263184761d7",
+      "size_bytes": 969
+    },
+    {
+      "file": "qaqc/frozen_benchmark_dependency_sha256.csv",
+      "sha256": "e809fcc8c9ef4e7c8a7060f06c902e08143aef91191350202f743046fa544618",
+      "size_bytes": 270
+    },
+    {
+      "file": "qaqc/markov_grid_alignment_audit.csv",
+      "sha256": "a551d9f19022845c9280a9083afe531a2ee9c65a0abd7dddd1c6afa4f6493aaf",
+      "size_bytes": 3575
+    },
+    {
+      "file": "qaqc/markov_output_grid_and_range_audit.csv",
+      "sha256": "99054a065497e5e78b42ec96d0d69d77067217630b56de48332fb328d1fab722",
+      "size_bytes": 3383
+    },
+    {
+      "file": "qaqc/markov_persistence_inference_sample.csv",
+      "sha256": "9061f899d03ed321f3d5321b67e7f739991b97795b7c729986d096ada61b5bbc",
+      "size_bytes": 961
+    },
+    {
+      "file": "qaqc/markov_persistence_inference_summary.csv",
+      "sha256": "568fef81e3eee25260a89dbadf252a4aa7492b40b4cdd79bfdadbd04bb09baa4",
+      "size_bytes": 265
+    },
+    {
+      "file": "qaqc/markov_population_reconciliation.csv",
+      "sha256": "408d68612d9bef13224238bebf8475e89b4ccff4c4d737d334054d9e0ea36354",
+      "size_bytes": 432
+    },
+    {
+      "file": "qaqc/notebook_run_summary.csv",
+      "sha256": "ad5c7cf3788d323482f368686b12c06826d8c0dde8e9f65e44ccf910c925f347",
+      "size_bytes": 1039
+    },
+    {
+      "file": "qaqc/output_raster_manifest.csv",
+      "sha256": "04a06b0e5068edb1bbe2cb476309cec954ef44be07836d8b7c2525a6372a8314",
+      "size_bytes": 6618
+    },
+    {
+      "file": "qaqc/probability_row_validation.csv",
+      "sha256": "17572bde0253b18e90f3cba291c293982b03e6dcabbe70f76542b47371ebd8d8",
+      "size_bytes": 184
+    },
+    {
+      "file": "qaqc/spatial_block_bootstrap_markov_summary.csv",
+      "sha256": "2c50f45d7a504178656f7ead64680e469972b6ff0bee29960986acb2b4a639ab",
+      "size_bytes": 2053
+    },
+    {
+      "file": "qaqc/stripe_risk_cross_reference.csv",
+      "sha256": "23d6420a9665ab18fd03f8bdc7a1a2b32dbc05bccacb1fac4165f77de4cdb172",
+      "size_bytes": 3044
+    },
+    {
+      "file": "qaqc/stripe_risk_cross_reference_summary.csv",
+      "sha256": "e353ea9a2fa069544f718d0159749210ca6debe86f02c9ea40974c9c3bb42810",
+      "size_bytes": 114
+    },
+    {
+      "file": "qaqc/study_boundary_mask_verification.csv",
+      "sha256": "bcccf28f0006e4f319b03ac1129402907cc1f005edabd0c114f9ac748b763a86",
+      "size_bytes": 739
+    },
+    {
+      "file": "qaqc/temporal_block_bootstrap_transition_probabilities.csv",
+      "sha256": "dad2a21bac891e1559b3493d3051729e72920c60c28dcabf0d77064a5eef3843",
+      "size_bytes": 251
+    },
+    {
+      "file": "qaqc/transition_count_validation.csv",
+      "sha256": "2bac87c2212f4b70ec2c1b97dfcdaee8c3032bd1271bf5fd6f2cbe4a86945749",
+      "size_bytes": 63
+    },
+    {
+      "file": "qaqc/verified_input_manifest.csv",
+      "sha256": "0fa719cb8d130c29fa5b4dd1ec896751a041d15f23e71f09a08f07648916d5bc",
+      "size_bytes": 7839
+    },
+    {
+      "file": "qaqc/warnings_and_exclusions.csv",
+      "sha256": "fc3d4bff4646933d780c7316975d6ec8b1f2688de22d221a609e6b7193f2b8a7",
+      "size_bytes": 20
+    },
+    {
+      "file": "regime_classes.tif",
+      "sha256": "b1bafd6b54278e665925a0a628491909e880743d98f1f9cdceeacfe131ad09dd",
+      "size_bytes": 448537
+    },
+    {
+      "file": "study_area_mask.tif",
+      "sha256": "a17f6978e9ca3035ff98c39f1237b4038b9018f78e9c5e3f429cf71b1fc357de",
+      "size_bytes": 259110
+    },
+    {
+      "file": "study_area_polygon_mask.tif",
+      "sha256": "359fd5dca8be182ad0e6356ed62ba954a4a9e240786dc23f74abc046aa435bda",
+      "size_bytes": 257442
+    },
+    {
+      "file": "valid_transition_count.tif",
+      "sha256": "26145c58b308c0bb787bd1d7c5dd809340df03e239a84885750e902f4000b841",
+      "size_bytes": 372244
+    }
+  ],
+  "phase": "markov",
+  "requirements_freeze_sha256": "9700ee783672513164e62677ba271723ba2b70666fe7621d805277288276e1af",
+  "run_id": "markov_hotspot_dynamics_native30m_final_acceptance",
+  "started_utc": "2026-07-13T06:13:14.403913+00:00",
+  "status": "completed",
+  "verified_inputs": [
+    {
+      "file": "markov_hotspot_dynamics_ThesisAuditReady_REMEDIATED.ipynb",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/provenance/notebooks/markov_hotspot_dynamics_ThesisAuditReady_REMEDIATED.ipynb",
+      "role": "notebook_snapshot",
+      "sha256": "df88f23e302883cdb44669779b7b4dade29c60926fd8749eb0e0c61cccd254f2",
+      "size_bytes": 114051
+    },
+    {
+      "file": "hotspot_annual_summary_2000_2025.csv",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_annual_summary_2000_2025.csv",
+      "role": "phase3_annual_hotspot_summary",
+      "sha256": "ce7402fea2b4b3b089cbc3981e7974496c7c9cf721f29a5bed51fb4d461a5232",
+      "size_bytes": 9641
+    },
+    {
+      "file": "hotspot_flag_2000.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2000.tif",
+      "role": "phase3_hotspot_2000",
+      "sha256": "f22867af917ebf0d807cc614819305d808b033af7def78cdc2b6676f628d92bd",
+      "size_bytes": 113219
+    },
+    {
+      "file": "hotspot_flag_2001.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2001.tif",
+      "role": "phase3_hotspot_2001",
+      "sha256": "96f426f70b48c17579b06622a5406a233bf4471f7f79e5a27ac377bf72685b00",
+      "size_bytes": 102083
+    },
+    {
+      "file": "hotspot_flag_2002.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2002.tif",
+      "role": "phase3_hotspot_2002",
+      "sha256": "7e6fcae1a40d0675e41049e3f3f98bc8ebbb42703cb1c42d73025a4c7c3610ef",
+      "size_bytes": 122042
+    },
+    {
+      "file": "hotspot_flag_2003.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2003.tif",
+      "role": "phase3_hotspot_2003",
+      "sha256": "ef864da8cba296ce1cc047eeb407274a9e6f193789862955fb28ee17e87f4dbc",
+      "size_bytes": 112591
+    },
+    {
+      "file": "hotspot_flag_2004.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2004.tif",
+      "role": "phase3_hotspot_2004",
+      "sha256": "ff053947afaae502dd63a6461f5bfcc01073a55c1a6ca0d37c31c89b836666e9",
+      "size_bytes": 111809
+    },
+    {
+      "file": "hotspot_flag_2005.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2005.tif",
+      "role": "phase3_hotspot_2005",
+      "sha256": "eeb6aa96748eab20b2e0749d81e2c1fb05ecc7ae30cca17668d4f8438a56db9f",
+      "size_bytes": 113887
+    },
+    {
+      "file": "hotspot_flag_2006.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2006.tif",
+      "role": "phase3_hotspot_2006",
+      "sha256": "8e66ae5cd215bf4fd5667d73dde6c22a616d957f7ecc5a48fa2f7f9f83f0f223",
+      "size_bytes": 112217
+    },
+    {
+      "file": "hotspot_flag_2007.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2007.tif",
+      "role": "phase3_hotspot_2007",
+      "sha256": "35ee4c9e2ee3e04c712d917599c40f066ae2c3a612ff1d975a004314d988fcfc",
+      "size_bytes": 113403
+    },
+    {
+      "file": "hotspot_flag_2008.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2008.tif",
+      "role": "phase3_hotspot_2008",
+      "sha256": "b59254662de219de8df328dfee68fb8946ba47dc1de5a4e41389daeb0c694416",
+      "size_bytes": 105903
+    },
+    {
+      "file": "hotspot_flag_2009.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2009.tif",
+      "role": "phase3_hotspot_2009",
+      "sha256": "bf9ecc3367f3703813a16cdbe48db400bdd0e1ac45a1d91209bf3e5058848de6",
+      "size_bytes": 142864
+    },
+    {
+      "file": "hotspot_flag_2010.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2010.tif",
+      "role": "phase3_hotspot_2010",
+      "sha256": "b900516ceb3610a44252c27c23a7ccb64fa0eb48398a66b78da37610d67797a8",
+      "size_bytes": 102507
+    },
+    {
+      "file": "hotspot_flag_2011.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2011.tif",
+      "role": "phase3_hotspot_2011",
+      "sha256": "9e707aed05e1241f084b1c21f08f4290fac6369660e4dd7fffdd2c6bb078d2ab",
+      "size_bytes": 104607
+    },
+    {
+      "file": "hotspot_flag_2012.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2012.tif",
+      "role": "phase3_hotspot_2012",
+      "sha256": "d0f5d23d11a6e872f670fa0e7b3ae8a55ce79769741bac7218846dc7cf998a67",
+      "size_bytes": 110327
+    },
+    {
+      "file": "hotspot_flag_2013.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2013.tif",
+      "role": "phase3_hotspot_2013",
+      "sha256": "89f455f83cb5686c800a3ed2795ee7eefed9bb29eff1b9a99e11c9bd318eba2f",
+      "size_bytes": 107671
+    },
+    {
+      "file": "hotspot_flag_2014.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2014.tif",
+      "role": "phase3_hotspot_2014",
+      "sha256": "5ddd163b40c4ab32f247f3e2276f3004bcfa1c7a4ba5b7ab3373470840101043",
+      "size_bytes": 114324
+    },
+    {
+      "file": "hotspot_flag_2015.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2015.tif",
+      "role": "phase3_hotspot_2015",
+      "sha256": "007ce093baa82e8ef51d24a8ce60f0d4e200c741a4d9209c7c0331d330c39b21",
+      "size_bytes": 107073
+    },
+    {
+      "file": "hotspot_flag_2016.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2016.tif",
+      "role": "phase3_hotspot_2016",
+      "sha256": "b1e3a4721bdc74a55914da2cc605fc2b897c9f14333aa5da548d9bd18b5ea98b",
+      "size_bytes": 95867
+    },
+    {
+      "file": "hotspot_flag_2017.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2017.tif",
+      "role": "phase3_hotspot_2017",
+      "sha256": "159e47938a2137f48b61d3730f48751bb25ed7b00c237c2fb3000e46697b9d46",
+      "size_bytes": 114273
+    },
+    {
+      "file": "hotspot_flag_2018.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2018.tif",
+      "role": "phase3_hotspot_2018",
+      "sha256": "c103c79b69dae74615c53cd328cc432165eb4d07140694b6c452a670cc2ffc05",
+      "size_bytes": 117389
+    },
+    {
+      "file": "hotspot_flag_2019.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2019.tif",
+      "role": "phase3_hotspot_2019",
+      "sha256": "82fdfd66e9be3d3f0eea1b049e59bfb99c2d75c047dd1c79a35103515ceddb47",
+      "size_bytes": 109410
+    },
+    {
+      "file": "hotspot_flag_2020.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2020.tif",
+      "role": "phase3_hotspot_2020",
+      "sha256": "870923164aa7c6b5f6965fb9e17cd36bee2ab7568fe9c8c1f76261f713d68857",
+      "size_bytes": 104855
+    },
+    {
+      "file": "hotspot_flag_2021.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2021.tif",
+      "role": "phase3_hotspot_2021",
+      "sha256": "1501fc2e9526be893bf53fa337af5fb649029e6c8fdd96612483e99ec24e664d",
+      "size_bytes": 105625
+    },
+    {
+      "file": "hotspot_flag_2022.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2022.tif",
+      "role": "phase3_hotspot_2022",
+      "sha256": "6b27cc41c1a0bdc382d7555f69b8bddc9c6ee99a0827b45d9fe247a1712f9d28",
+      "size_bytes": 106591
+    },
+    {
+      "file": "hotspot_flag_2023.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2023.tif",
+      "role": "phase3_hotspot_2023",
+      "sha256": "b256ea3f86061f7b6cd3c5b2c02cc7c454ea3bb5039b52681ab8110fca61d8b6",
+      "size_bytes": 100027
+    },
+    {
+      "file": "hotspot_flag_2024.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2024.tif",
+      "role": "phase3_hotspot_2024",
+      "sha256": "a75eb4a28c4b7206ad19e08483e535c835004b3eb2bcf368cf163f5a4cc7486e",
+      "size_bytes": 92257
+    },
+    {
+      "file": "hotspot_flag_2025.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hotspot_flag_2025.tif",
+      "role": "phase3_hotspot_2025",
+      "sha256": "827d74a897aac4a8244b2af30e4f302ae0ebe8c1f1a3ab692a17c482999366b6",
+      "size_bytes": 102023
+    },
+    {
+      "file": "hpi_2000_2025.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hpi_2000_2025.tif",
+      "role": "phase3_hpi",
+      "sha256": "089c0ef744c5d28ca3d1ebea52e1d623bfd3748a82b9d4ec6209b57eecb3e92d",
+      "size_bytes": 740539
+    },
+    {
+      "file": "Phase3_hotspot_detection_ThesisAuditReady.ipynb",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/provenance/notebooks/Phase3_hotspot_detection_ThesisAuditReady.ipynb",
+      "role": "phase3_notebook_snapshot",
+      "sha256": "ff65608c7ba11a05a78921281247f434b5c2f38125ec2ec8e5cfb27c0d7c6283",
+      "size_bytes": 95112
+    },
+    {
+      "file": "run_manifest.json",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/provenance/run_manifest.json",
+      "role": "phase3_run_manifest",
+      "sha256": "c85a82fa1f2e95fc8c01005e7226cf16557db9e5203d325a09a221505c1f0eb0",
+      "size_bytes": 41613
+    },
+    {
+      "file": "RUN_COMPLETE.json",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/provenance/RUN_COMPLETE.json",
+      "role": "phase3_run_receipt",
+      "sha256": "17eb9228979533089331d41b6ed5a8ae02efadd2d4c65e1f431626daecbe330d",
+      "size_bytes": 308
+    },
+    {
+      "file": "annual_raster_inventory.csv",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/qaqc/annual_raster_inventory.csv",
+      "role": "phase3_stripe_inventory",
+      "sha256": "fcc87cebf92c839a217f5c53dc6da3fc4943cfc996a17381ea5e7d7a4a87bc6c",
+      "size_bytes": 11959
+    },
+    {
+      "file": "study_mask_relaxed.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/study_mask_relaxed.tif",
+      "role": "phase3_study_mask",
+      "sha256": "1be8fb287ab8be3f8f11bac2f54cf0b16e97e04fe6dbe6ac9f3d705a733bf124",
+      "size_bytes": 81631
+    },
+    {
+      "file": "hpi_valid_year_count_2000_2025.tif",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hpi_valid_year_count_2000_2025.tif",
+      "role": "phase3_valid_year_count",
+      "sha256": "0f81f9795671feb2e1d98c3b843ab2470818f7a637efe7307510771057aefa7c",
+      "size_bytes": 147675
+    },
+    {
+      "file": "Peshawar_Boundary.geojson",
+      "path_at_execution": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/Peshawar_Boundary.geojson",
+      "role": "study_boundary",
+      "sha256": "6b09786f7d036ccb5b923b04720ba06101330c663e646f2468d5a7566ca1231a",
+      "size_bytes": 14395
+    }
+  ]
+}

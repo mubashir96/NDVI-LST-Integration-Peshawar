@@ -1,0 +1,7 @@
+Peshawar OSM operational boundary GeoJSON outputs
+Source: user-uploaded OSM-derived district and Tehsil shapefiles
+GeoJSON CRS: EPSG:4326 / WGS84 lon-lat
+Original/project CRS for area: EPSG:32642
+District area EPSG:32642: 1429.175663 km²
+Tehsil count: 7
+Tehsil dissolved area EPSG:32642: 1429.175663 km²

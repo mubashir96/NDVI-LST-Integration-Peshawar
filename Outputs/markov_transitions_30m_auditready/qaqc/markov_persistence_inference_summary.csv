@@ -1,0 +1,2 @@
+tested_pixels,bh_significant_pixels,by_significant_pixels,fdr_alpha,test,alternative,null_probability,primary_fdr,sensitivity_fdr,laplace_alpha,untested_encoding,configuration_valid
+367692,32790,14036,0.05,one_sided_exact_binomial,greater,0.5,BH,BY,0.0,nodata,True

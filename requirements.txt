@@ -1,0 +1,21 @@
+# Python dependencies imported by the supplied project notebooks.
+# Versions are intentionally unpinned because the supplied project files do
+# not provide one authoritative, tested environment freeze.
+#
+# Recommended: create a clean virtual environment and record the exact
+# installed versions after validating the complete workflow.
+
+numpy
+pandas
+rasterio
+geopandas
+scipy
+pymannkendall
+matplotlib
+joblib
+affine
+shapely
+
+# The notebooks also use Google Colab's `google.colab` module for Drive
+# mounting. It is provided by the Colab runtime and is not installed here.
+# When running locally, remove/adapt the Colab mount cells and configure paths.

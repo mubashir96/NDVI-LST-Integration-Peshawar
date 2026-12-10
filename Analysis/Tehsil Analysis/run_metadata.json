@@ -1,0 +1,40 @@
+{
+  "l7_offset_years": [
+    2001,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2012
+  ],
+  "l7_source": "coverage report Peshawar_CoverageReport_2000_2025.csv",
+  "apply_l7_offset": true,
+  "min_valid_years": 20,
+  "common_pixels": 1585612,
+  "polygon_pixels": 1588002,
+  "baseline_block_px": 64,
+  "block_sizes_tested": [
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "n_boot": 1000,
+  "seed": 42,
+  "inputs_used": {
+    "hpi": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase3_auditready/hpi_2000_2025.tif",
+    "pearson_r": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase2/coupling_pearson_r_2000_2025.tif",
+    "ndvi_slope": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase2/mk_ndvi_sens_slope_2000_2025.tif",
+    "lst_slope": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase2/mk_lst_sens_slope_2000_2025.tif",
+    "ndvi_trend": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase2/mk_ndvi_trend_direction_2000_2025.tif",
+    "lst_trend": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase2/mk_lst_trend_direction_2000_2025.tif",
+    "regime": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/markov_transitions_30m_auditready/regime_classes.tif",
+    "suitability": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase4_c4_removed_auditready/wlc_suitability_c4_removed_2000_2025.tif",
+    "suit_class": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/outputs/phase4_c4_removed_auditready/wlc_suitability_classes_c4_removed_2000_2025.tif",
+    "landcover": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/covariates/Peshawar_WorldCover_2021.tif",
+    "elevation": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/covariates/Peshawar_SRTM_elevation.tif",
+    "slope_deg": "/content/drive/MyDrive/GEE_Peshawar_TimeSeries_V4/covariates/Peshawar_SRTM_slope.tif"
+  }
+}

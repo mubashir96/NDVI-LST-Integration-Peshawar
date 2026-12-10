@@ -1,0 +1,2 @@
+replicates,sample_pixels,median_spearman_rho,rho_ci_low_2_5,rho_ci_high_97_5,median_top_quintile_jaccard
+999,5000,0.9997552884062114,0.998688651731546,0.9999798686551946,0.9880715705765407

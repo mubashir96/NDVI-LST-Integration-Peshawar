@@ -1,0 +1,2 @@
+nominal_eligible_pixels,n_eff_available_pixels,inference_eligible_n_eff_ge_min_pixels,median_n_eff,min_effective_n_required,max_temporal_lag,bh_significant_pixels,by_significant_pixels,robust_negative_confirmatory_pixels
+1585612,1585612,1585449,24.671672821044922,10.0,3,485199,0,482812

@@ -1,0 +1,15 @@
+variable,tehsil,observed_mean,expected_from_landcover_mix,residual_observed_minus_expected
+LST_C,Badabher,45.6238,42.4662,3.1577
+LST_C,Peshawar City,42.7805,41.9366,0.8439
+LST_C,Mathra,37.7896,40.5455,-2.7558
+LST_C,Chamkani,38.8801,40.4355,-1.5554
+LST_C,Hassan Khel,40.5406,41.5987,-1.0581
+LST_C,Shah Alam,35.7091,39.801,-4.0919
+LST_C,Peshtakhara,43.5487,41.6727,1.876
+NDVI,Badabher,0.2656,0.3103,-0.0448
+NDVI,Peshawar City,0.2749,0.2905,-0.0156
+NDVI,Mathra,0.3896,0.3458,0.0439
+NDVI,Chamkani,0.3786,0.3513,0.0274
+NDVI,Hassan Khel,0.3648,0.3485,0.0163
+NDVI,Shah Alam,0.397,0.3541,0.0429
+NDVI,Peshtakhara,0.2988,0.3214,-0.0226

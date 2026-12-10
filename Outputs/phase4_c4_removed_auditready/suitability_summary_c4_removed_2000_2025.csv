@@ -1,0 +1,2 @@
+analysis_period,season,criteria_count,removed_criterion,weight_method,analysis_support_m,valid_pixels,valid_area_km2,mean_si,std_si,min_si,max_si
+2000-2025,May-September,4,C4_NDVI_LST_divergence,principal_eigenvector,30,1585612,1427.0508,0.37325283885002136,0.13762378692626953,0.04180070757865906,0.8538958430290222

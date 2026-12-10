@@ -1,0 +1,31 @@
+{
+  "analysis_support_m": 30,
+  "benchmark_schema": "markov_native30m_benchmark_v1",
+  "crs": "EPSG:32642",
+  "frozen_transform": [
+    30.0,
+    0.0,
+    628785.0,
+    0.0,
+    -30.0,
+    3939015.0
+  ],
+  "methodology_version": "markov_v37_native30m_binomial_bh_striperisk_2026-07-13",
+  "metrics": {
+    "class_0": 757060,
+    "class_1": 468571,
+    "class_2": 102725,
+    "class_3": 36999,
+    "class_4": 202966,
+    "classified_pixels": 1568321,
+    "low_transition_support_pixels": 7955,
+    "polygon_excluded_support_pixels": 2390,
+    "polygon_pixels": 1588002,
+    "support_domain_pixels": 1585612,
+    "transition_eligible_pixels": 1577657,
+    "undefined_persistence_pixels": 9336
+  },
+  "review_status": "accepted_trusted_native30m_baseline",
+  "reviewed_by": "AAA",
+  "reviewed_utc": "7/13/2026"
+}

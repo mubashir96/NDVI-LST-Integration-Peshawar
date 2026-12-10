@@ -1,0 +1,57 @@
+variable,tehsil,landcover,n_pixels,mean
+LST_C,Badabher,Tree cover,26546,41.5021
+LST_C,Badabher,Cropland,179665,45.0737
+LST_C,Badabher,Built-up,25270,44.8832
+LST_C,Badabher,Bare / sparse,52022,47.0275
+LST_C,Peshawar City,Tree cover,17405,40.1373
+LST_C,Peshawar City,Cropland,91288,41.175
+LST_C,Peshawar City,Built-up,142163,43.1497
+LST_C,Peshawar City,Bare / sparse,26080,46.5388
+LST_C,Mathra,Tree cover,70937,35.9192
+LST_C,Mathra,Cropland,137270,37.5111
+LST_C,Mathra,Built-up,40319,39.0268
+LST_C,Mathra,Bare / sparse,14737,44.8954
+LST_C,Chamkani,Tree cover,43279,36.8742
+LST_C,Chamkani,Cropland,52881,38.5348
+LST_C,Chamkani,Built-up,35097,40.1135
+LST_C,Chamkani,Bare / sparse,5360,45.8472
+LST_C,Hassan Khel,Tree cover,83274,37.7484
+LST_C,Hassan Khel,Cropland,7048,45.679
+LST_C,Hassan Khel,Built-up,2424,45.1339
+LST_C,Hassan Khel,Bare / sparse,6744,45.6386
+LST_C,Shah Alam,Tree cover,36462,34.1306
+LST_C,Shah Alam,Cropland,44174,36.045
+LST_C,Shah Alam,Built-up,21446,38.457
+LST_C,Shah Alam,Bare / sparse,1294,36.3961
+LST_C,Peshtakhara,Tree cover,5267,42.1916
+LST_C,Peshtakhara,Cropland,46291,42.9827
+LST_C,Peshtakhara,Built-up,12713,43.4392
+LST_C,Peshtakhara,Bare / sparse,6159,46.1167
+NDVI,Badabher,Tree cover,26546,0.3999
+NDVI,Badabher,Cropland,179665,0.2764
+NDVI,Badabher,Built-up,25270,0.2344
+NDVI,Badabher,Bare / sparse,52022,0.1812
+NDVI,Peshawar City,Tree cover,17405,0.4251
+NDVI,Peshawar City,Cropland,91288,0.3466
+NDVI,Peshawar City,Built-up,142163,0.2282
+NDVI,Peshawar City,Bare / sparse,26080,0.188
+NDVI,Mathra,Tree cover,70937,0.4817
+NDVI,Mathra,Cropland,137270,0.4144
+NDVI,Mathra,Built-up,40319,0.3114
+NDVI,Mathra,Bare / sparse,14737,0.1746
+NDVI,Chamkani,Tree cover,43279,0.4711
+NDVI,Chamkani,Cropland,52881,0.3972
+NDVI,Chamkani,Built-up,35097,0.2741
+NDVI,Chamkani,Bare / sparse,5360,0.2125
+NDVI,Hassan Khel,Tree cover,83274,0.4712
+NDVI,Hassan Khel,Cropland,7048,0.2673
+NDVI,Hassan Khel,Built-up,2424,0.2254
+NDVI,Hassan Khel,Bare / sparse,6744,0.1864
+NDVI,Shah Alam,Tree cover,36462,0.4843
+NDVI,Shah Alam,Cropland,44174,0.4143
+NDVI,Shah Alam,Built-up,21446,0.2848
+NDVI,Shah Alam,Bare / sparse,1294,0.2662
+NDVI,Peshtakhara,Tree cover,5267,0.3854
+NDVI,Peshtakhara,Cropland,46291,0.3162
+NDVI,Peshtakhara,Built-up,12713,0.2605
+NDVI,Peshtakhara,Bare / sparse,6159,0.2089

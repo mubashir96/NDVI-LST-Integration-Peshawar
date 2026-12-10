@@ -1,0 +1,2 @@
+methodology_version,criteria_count,removed_criterion,primary_weight_method,weights_sum,lambda_max,ci,cr,cr_below_0_10,polygon_pixels,common_valid_pixels,class_total_pixels,all_scores_finite,scores_within_0_1,maximum_wlc_recalculation_error,mean_wlc_recalculation_error,forbidden_c4_outputs
+phase4_v36_c4_removed_principal_eigenvector_2026-07-13,4,C4_NDVI_LST_divergence,principal_eigenvector,1.0,4.0309834982978945,0.010327832765964828,0.01147536973996092,True,1588002,1585612,1585612,True,True,2.9802294965186604e-08,8.108692053136524e-09,0

@@ -1,0 +1,22 @@
+file,crs,width,height,transform,pixel_size_m,grid_congruent,exact_companion_geometry,nodata,raw_storage_finite,valid_values_finite,valid_pixel_count,value_rule,range_or_code_check
+P_HH.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-9999.0,True,True,811261,"[0,1]",True
+P_HN.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-9999.0,True,True,811261,"[0,1]",True
+P_NH.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-9999.0,True,True,1576812,"[0,1]",True
+P_NN.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-9999.0,True,True,1576812,"[0,1]",True
+hotspot_year_count.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,finite,True
+hpi_markov.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-9999.0,True,True,1585612,"[0,1]",True
+markov_classified_mask.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,"{0,1}",True
+markov_eligible_mask.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,"{0,1}",True
+n_HH.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,finite,True
+n_HN.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,finite,True
+n_NH.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,finite,True
+n_NN.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,finite,True
+persistence_p_one_sided.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-9999.0,True,True,367692,"[0,1]",True
+persistence_q_bh.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-9999.0,True,True,367692,"[0,1]",True
+persistence_q_by.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-9999.0,True,True,367692,"[0,1]",True
+persistence_sig_bh.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,367692,"{0,1}",True
+persistence_sig_by.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,367692,"{0,1}",True
+regime_classes.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1568321,"{0,1,2,3,4}",True
+study_area_mask.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,"{0,1}",True
+study_area_polygon_mask.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,"{0,1}",True
+valid_transition_count.tif,EPSG:32642,1558,2034,"(30.0, 0.0, 717555.0, 0.0, -30.0, 3788415.0, 0.0, 0.0, 1.0)",30.0,True,True,-1.0,True,True,1588002,finite,True

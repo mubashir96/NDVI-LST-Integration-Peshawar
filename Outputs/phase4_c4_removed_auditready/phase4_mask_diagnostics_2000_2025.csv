@@ -1,0 +1,5 @@
+criterion_mask,pixels_valid,pixels_lost_vs_phase3_floor,pct_of_phase3_floor
+mean_lst,1585612,0,100.0
+hpi,1585612,0,100.0
+inverse_ndvi,1585612,0,100.0
+ndvi_decline,1585612,0,100.0

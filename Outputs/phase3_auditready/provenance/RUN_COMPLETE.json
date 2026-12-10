@@ -1,0 +1,9 @@
+{
+  "completed_utc": "2026-07-12T10:43:01.616415+00:00",
+  "input_count": 32,
+  "manifest": "provenance/run_manifest.json",
+  "manifest_sha256": "c85a82fa1f2e95fc8c01005e7226cf16557db9e5203d325a09a221505c1f0eb0",
+  "output_count": 172,
+  "run_id": "phase3_hotspot_final_acceptance",
+  "status": "completed"
+}
