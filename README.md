@@ -127,7 +127,7 @@ Extract `Python Notebooks.zip`. Use the following files as the recommended main 
 
 | Notebook supplied in archive | Repository destination | Role |
 |---|---|---|
-| `Phase2_notebook_Final(3).ipynb` | `notebooks/phase2/` | Phase 2 NDVI–LST temporal/coupling analysis |
+| `Phase2_notebook_Final.ipynb` | `notebooks/phase2/` | Phase 2 NDVI–LST temporal/coupling analysis |
 | `Phase2_v35a_Provenance_and_SHA256.ipynb` | `notebooks/phase2/` | Phase 2 input, output, and provenance/checksum support |
 | `Phase3_hotspot_detection_ThesisAuditReady.ipynb` | `notebooks/phase3/` | Thermal-hotspot indicator and persistence analysis |
 | `markov_hotspot_dynamics_ThesisAuditReady_REMEDIATED.ipynb` | `notebooks/markov/` | Remediated Markov hotspot-dynamics analysis |
